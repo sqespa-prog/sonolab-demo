@@ -11,8 +11,8 @@
     <meta name="description" content="SonoLab — тренажёр УЗИ-навигации для врачей: датчик на теле человека → соответствующее УЗИ-изображение (симуляция всего тела и настоящие записи)." />
     <title>SonoLab — тренажёр УЗИ-навигации</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1116'/%3E%3Cpath d='M7 9h18l-3 15H10z' fill='none' stroke='%232fb8ac' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-D_YK41e3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BU_S6tnN.css">
+    <script type="module" crossorigin src="./assets/index-BGOwgusQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-gNLIbX4C.css">
   </head>
   <body>
     <div id="app">
@@ -23,12 +23,18 @@
           <span class="brand-sub">тренажёр УЗИ-навигации</span>
         </div>
 
-        <div class="mode-switch" role="group" aria-label="Источник изображения">
-          <button type="button" id="modeSim" aria-pressed="true"
-            title="Изображение рассчитывается из 3D-анатомии: датчик можно поставить в любую точку тела">Симуляция · всё тело</button>
-          <button type="button" id="modeRec" aria-pressed="false"
-            title="Настоящие УЗИ-записи: датчик ведётся вдоль записанного прохода">Реальные записи</button>
-        </div>
+        <nav class="mode-switch section-menu" aria-label="Разделы">
+          <button type="button" id="secAtlas" data-section="atlas" aria-pressed="false"
+            title="Атлас: тело человека по слоям (кожа, жир, фасции, мышцы, кости, сосуды, нервы, органы), прозрачность, указка, вращение">Атлас</button>
+          <button type="button" id="modeSim" data-section="scan" aria-pressed="true"
+            title="Сканирование: изображение рассчитывается из 3D-анатомии, датчик можно поставить в любую точку тела">Сканирование</button>
+          <button type="button" id="modeRec" data-section="records" aria-pressed="false"
+            title="Реальные записи: настоящие УЗИ-записи, датчик ведётся вдоль записанного прохода">Реальные записи</button>
+          <button type="button" id="secOwn" data-section="own" aria-pressed="false"
+            title="Свои записи: загрузить своё видео, серию снимков или DICOM (остаются в этом браузере), разметить и тренироваться">Свои записи</button>
+          <button type="button" id="secLearn" data-section="learn" aria-pressed="false"
+            title="Обучение: курс из модулей 0–9 и задания на изображении сканирования">Обучение</button>
+        </nav>
 
         <label class="case-pick" id="casePick" hidden title="Выбор настоящей УЗИ-записи. Записи сгруппированы по областям тела.">
           <span>Запись:</span>
@@ -117,6 +123,6 @@
         <button type="button" class="icon-btn" id="helpClose" aria-label="Закрыть">✕</button>
       </div>
       <div class="help-body" id="helpBody"></div>
-    </dialog>
+    </dialog>
   </body>
 </html>
