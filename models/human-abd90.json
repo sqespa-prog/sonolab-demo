@@ -3,118 +3,118 @@
  "frame": "body: +X к голове, +Y вентрально (вверх), +Z к левой стороне пациента; метры; спина на Y=0; таз в X=Z=0",
  "landmarks": {
   "shoulderR": [
-   0.45355,
-   0.11936,
-   -0.20517
+   0.45787,
+   0.1357,
+   -0.19881
   ],
   "elbowR": [
-   0.45355,
-   0.11936,
-   -0.45674
+   0.45787,
+   0.1357,
+   -0.47518
   ],
   "wristR": [
-   0.45355,
-   0.11936,
-   -0.71922
+   0.45787,
+   0.1357,
+   -0.75178
   ],
   "middleFingerBaseR": [
-   0.44212,
-   0.12356,
-   -0.83193
+   0.44593,
+   0.13281,
+   -0.86548
   ],
   "thumbTipR": [
-   0.54312,
-   0.11998,
-   -0.83434
+   0.5328,
+   0.18601,
+   -0.86801
   ],
   "head": [
-   0.65471,
-   0.14449,
+   0.66043,
+   0.16078,
    0.0
   ],
   "headTop": [
-   0.80858,
-   0.14398,
+   0.81526,
+   0.16026,
    0.0
   ],
   "pelvis": [
    0.0,
-   0.10424,
+   0.12052,
    0.0
   ],
   "anklesMid": [
-   -0.87383,
-   0.11641,
+   -0.8495,
+   0.1322,
    0.0
   ],
   "shoulderL": [
-   0.45355,
-   0.11936,
-   0.20517
+   0.45787,
+   0.1357,
+   0.19881
   ],
   "elbowL": [
-   0.20581,
-   0.11936,
-   0.24885
+   0.1907,
+   0.08296,
+   0.24592
   ],
   "wristL": [
-   -0.05269,
-   0.11936,
-   0.29443
+   -0.07669,
+   0.03019,
+   0.29307
   ],
   "middleFingerBaseL": [
-   -0.16438,
-   0.12874,
-   0.31145
+   -0.18536,
+   0.00944,
+   0.32201
   ],
   "hipR": [
-   -0.00573,
-   0.09366,
-   -0.10977
+   -0.00583,
+   0.10989,
+   -0.10549
   ],
   "kneeR": [
-   -0.43407,
-   0.12824,
-   -0.14925
+   -0.44126,
+   0.14467,
+   -0.15031
   ],
   "ankleR": [
-   -0.87383,
-   0.11641,
-   -0.19636
+   -0.8495,
+   0.1322,
+   -0.19797
   ],
   "toeR": [
-   -0.91594,
-   0.26213,
-   -0.19241
+   -0.89367,
+   0.28312,
+   -0.19382
   ],
   "hipL": [
-   -0.00573,
-   0.09366,
-   0.10977
+   -0.00583,
+   0.10989,
+   0.10549
   ],
   "kneeL": [
-   -0.43407,
-   0.12824,
-   0.14925
+   -0.44126,
+   0.14467,
+   0.15031
   ],
   "ankleL": [
-   -0.87383,
-   0.11641,
-   0.19636
+   -0.8495,
+   0.1322,
+   0.19797
   ],
   "toeL": [
-   -0.91594,
-   0.26213,
-   0.19241
+   -0.89367,
+   0.28312,
+   0.19382
   ],
   "neck": [
-   0.55829,
-   0.11252,
+   0.56324,
+   0.12881,
    0.0
   ]
  },
- "forearmMinY": 0.08376,
- "heightM": 1.7481,
+ "forearmMinY": 0.10039,
+ "heightM": 1.7331,
  "pose": {
   "id": "abd90",
   "ru": "Рука отведена 90°, ладонь вверх",
@@ -124,9 +124,16 @@
    0
   ],
   "supinationCheck": {
-   "twistDeg": 129,
-   "thumbCranialM": 0.0896,
-   "palmNormalVentral": 0.819
+   "twistDeg": 96,
+   "thumbCranialM": 0.0749,
+   "thumbLateralM": 0.1162,
+   "palmNormalVentral": 0.999,
+   "left": {
+    "twistDeg": -90,
+    "thumbCranialM": -0.0899,
+    "thumbLateralM": 0.1103,
+    "palmNormalVentral": 0.983
+   }
   },
   "arms": {
    "right": [
@@ -135,7 +142,7 @@
    ],
    "left": [
     10.0,
-    0.0
+    -11.0
    ]
   },
   "legs": {
@@ -151,50 +158,36 @@
    ],
    "level": -0.002,
    "xRange": [
-    -1.124,
-    0.878
+    -1.099,
+    0.883
    ],
    "across": [
-    -0.297,
-    0.297
+    -0.466,
+    0.299
    ],
    "head": null,
    "armBoards": [
     {
      "side": "R",
      "from": [
-      0.45355,
-      0.11936,
-      -0.20517
+      0.45787,
+      0.1357,
+      -0.19881
      ],
      "to": [
-      0.44212,
-      0.12356,
-      -0.83193
+      0.44593,
+      0.13281,
+      -0.86548
      ],
-     "level": 0.0613
-    },
-    {
-     "side": "L",
-     "from": [
-      0.45355,
-      0.11936,
-      0.20517
-     ],
-     "to": [
-      -0.16438,
-      0.12874,
-      0.31145
-     ],
-     "level": 0.0613
+     "level": 0.0745
     }
    ]
   },
   "camera": {
    "target": [
     -0.04,
-    0.124,
-    -0.301
+    0.142,
+    -0.274
    ],
    "dir": [
     -0.387,
@@ -202,7 +195,7 @@
     0.0
    ],
    "halfLen": 0.98,
-   "halfWide": 0.679
+   "halfWide": 0.74
   }
  },
  "macroTargets": [
@@ -219,6 +212,76 @@
    0.5
   ]
  ],
+ "modifiers": [
+  [
+   "macrodetails/universal-male-young-averagemuscle-averageweight.target.gz",
+   -0.43
+  ],
+  [
+   "macrodetails/universal-male-young-averagemuscle-maxweight.target.gz",
+   0.43
+  ],
+  [
+   "macrodetails/proportions/male-young-averagemuscle-averageweight-idealproportions.target.gz",
+   -0.215
+  ],
+  [
+   "macrodetails/proportions/male-young-averagemuscle-maxweight-idealproportions.target.gz",
+   0.215
+  ],
+  [
+   "macrodetails/height/male-young-averagemuscle-averageweight-maxheight.target.gz",
+   0.025
+  ],
+  [
+   "arms/measure-upperarm-length-incr.target.gz",
+   0.31
+  ],
+  [
+   "arms/measure-lowerarm-length-incr.target.gz",
+   0.18
+  ],
+  [
+   "legs/measure-lowerleg-height-decr.target.gz",
+   0.56
+  ],
+  [
+   "neck/measure-neck-circ-incr.target.gz",
+   0.46
+  ],
+  [
+   "head/head-scale-horiz-incr.target.gz",
+   0.27
+  ],
+  [
+   "torso/measure-bust-circ-incr.target.gz",
+   0.47
+  ],
+  [
+   "torso/measure-waist-circ-incr.target.gz",
+   1.0
+  ],
+  [
+   "hip/hip-scale-horiz-decr.target.gz",
+   0.23
+  ],
+  [
+   "buttocks/buttocks-volume-incr.target.gz",
+   0.84
+  ],
+  [
+   "feet/l-foot-scale-incr.target.gz",
+   0.087
+  ],
+  [
+   "feet/r-foot-scale-incr.target.gz",
+   0.087
+  ],
+  [
+   "torso/measure-shoulder-dist-decr.target.gz",
+   0.57
+  ]
+ ],
  "assets": [
   "clothes/male_casualsuit06/male_casualsuit06.mhclo",
   "hair/short02/short02.mhclo",
@@ -228,6 +291,6 @@
   "skins/young_caucasian_male/young_caucasian_male.mhmat",
   "eyes/materials/brownlight.mhmat"
  ],
- "triangles": 62048,
+ "triangles": 62020,
  "license": "CC0-1.0 (MakeHuman / MPFB assets); сборка — SonoLab"
 }
