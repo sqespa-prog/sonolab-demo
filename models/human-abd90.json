@@ -156,7 +156,7 @@
     1,
     0
    ],
-   "level": -0.002,
+   "level": -0.0019,
    "xRange": [
     -1.099,
     0.883
@@ -291,6 +291,6 @@
   "skins/young_caucasian_male/young_caucasian_male.mhmat",
   "eyes/materials/brownlight.mhmat"
  ],
- "triangles": 62020,
+ "triangles": 62018,
  "license": "CC0-1.0 (MakeHuman / MPFB assets); сборка — SonoLab"
 }
