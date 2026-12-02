@@ -24,9 +24,9 @@
    "rockDeg": 0,
    "depthCm": 8,
    "targetPoint": [
-    -0.3357,
+    -0.3354,
     0.1213,
-    -0.1356
+    -0.1391
    ],
    "target": {
     "name": "Sciatic nerve",
@@ -124,10 +124,10 @@
    },
    "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
    "targetFrac": [
-    0.61,
-    0.53
+    0.53,
+    0.52
    ],
-   "modelDepthCm": 4.3
+   "modelDepthCm": 4.2
   },
   "SCI_R": {
    "ru": "Подъягодичная седалищная (вид снизу) справа",
@@ -149,9 +149,9 @@
    "rockDeg": 0,
    "depthCm": 8.5,
    "targetPoint": [
-    -0.0824,
-    0.0806,
-    -0.109
+    -0.0828,
+    0.0798,
+    -0.1094
    ],
    "target": {
     "name": "Sciatic nerve",
@@ -204,6 +204,237 @@
     {
      "name": "Inferior gluteal artery",
      "side": "right",
+     "role": "vessel"
+    }
+   ],
+   "card": {
+    "target": "Седалищный нерв под большой ягодичной мышцей между большим вертелом и седалищным бугром",
+    "landmarks": [
+     "Большая ягодичная мышца",
+     "Большой вертел и седалищный бугор",
+     "Длинная головка двуглавой мышцы бедра"
+    ],
+    "danger": [
+     "Нижняя ягодичная артерия",
+     "Задний кожный нерв бедра"
+    ],
+    "typicalDepth": "3–6 см",
+    "depthCm": [
+     3,
+     6
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "targetFrac": [
+    0.54,
+    0.47
+   ],
+   "modelDepthCm": 4
+  },
+  "POP_L": {
+   "ru": "Подколенная седалищная (вид снизу) слева",
+   "group": "Нижняя конечность",
+   "point": [
+    -0.335,
+    0.1245,
+    0.1393
+   ],
+   "dir": [
+    -0.0782,
+    -0.9646,
+    0.252
+   ],
+   "x": -0.335,
+   "z": 0.1393,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 8,
+   "targetPoint": [
+    -0.3354,
+    0.1213,
+    0.1391
+   ],
+   "target": {
+    "name": "Sciatic nerve",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Sciatic nerve",
+     "side": "left"
+    },
+    {
+     "name": "Popliteal artery",
+     "side": "left"
+    },
+    {
+     "name": "Popliteal vein",
+     "side": "left"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "left"
+    },
+    {
+     "name": "Semimembranosus muscle",
+     "side": "left"
+    },
+    {
+     "name": "Femur",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sciatic nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Tibial nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Common fibular nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Popliteal artery",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Popliteal vein",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Semimembranosus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Semitendinosus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Femur",
+     "side": "left",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Седалищный нерв у деления на большеберцовый и общий малоберцовый (5–7 см выше подколенной складки)",
+    "landmarks": [
+     "Подколенные артерия и вена (глубже и медиальнее нерва)",
+     "Двуглавая мышца бедра латерально",
+     "Полуперепончатая и полусухожильная медиально"
+    ],
+    "danger": [
+     "Подколенные артерия и вена"
+    ],
+    "typicalDepth": "2,5–5 см (у взрослого со средним ИМТ; глубже при ожирении)",
+    "depthSource": "Schiarite L. et al. Rev Esp Anestesiol Reanim 2015;62:565–9 (3,32 ± 0,8 см, n = 62); Shanmugam P.K. et al. Anaesth Pain Intensive Care 2025;29(5):352–9 (нормальный ИМТ 3,2, ожирение 4,1 см; +0,06 см на 1 кг/м²)",
+    "depthCm": [
+     2.5,
+     5
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "targetFrac": [
+    0.47,
+    0.52
+   ],
+   "modelDepthCm": 4.2
+  },
+  "SCI_L": {
+   "ru": "Подъягодичная седалищная (вид снизу) слева",
+   "group": "Нижняя конечность",
+   "point": [
+    -0.0808,
+    0.0862,
+    0.1071
+   ],
+   "dir": [
+    -0.3044,
+    -0.6785,
+    0.6686
+   ],
+   "x": -0.0808,
+   "z": 0.1071,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 8.5,
+   "targetPoint": [
+    -0.0823,
+    0.0834,
+    0.1117
+   ],
+   "target": {
+    "name": "Sciatic nerve",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Sciatic nerve",
+     "side": "left"
+    },
+    {
+     "name": "Gluteus maximus muscle",
+     "side": "left"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "left"
+    },
+    {
+     "name": "Adductor magnus",
+     "side": "left"
+    },
+    {
+     "name": "Femur",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sciatic nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Gluteus maximus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Adductor magnus",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Femur",
+     "side": "left",
+     "role": "bone"
+    },
+    {
+     "name": "Inferior gluteal artery",
+     "side": "left",
      "role": "vessel"
     }
    ],
@@ -227,237 +458,6 @@
    "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
    "targetFrac": [
     0.53,
-    0.48
-   ],
-   "modelDepthCm": 4.1
-  },
-  "POP_L": {
-   "ru": "Подколенная седалищная (вид снизу) слева",
-   "group": "Нижняя конечность",
-   "point": [
-    -0.335,
-    0.1245,
-    0.1393
-   ],
-   "dir": [
-    -0.0782,
-    -0.9646,
-    0.252
-   ],
-   "x": -0.335,
-   "z": 0.1393,
-   "rotateDeg": 0,
-   "tiltDeg": 0,
-   "rockDeg": 0,
-   "depthCm": 8,
-   "targetPoint": [
-    -0.3346,
-    0.1235,
-    0.1441
-   ],
-   "target": {
-    "name": "Sciatic nerve",
-    "side": "left"
-   },
-   "expect": [
-    {
-     "name": "Sciatic nerve",
-     "side": "left"
-    },
-    {
-     "name": "Popliteal artery",
-     "side": "left"
-    },
-    {
-     "name": "Popliteal vein",
-     "side": "left"
-    },
-    {
-     "name": "Long head of biceps femoris",
-     "side": "left"
-    },
-    {
-     "name": "Semimembranosus muscle",
-     "side": "left"
-    },
-    {
-     "name": "Femur",
-     "side": "left"
-    }
-   ],
-   "labels": [
-    {
-     "name": "Sciatic nerve",
-     "side": "left",
-     "role": "target"
-    },
-    {
-     "name": "Tibial nerve",
-     "side": "left",
-     "role": "target"
-    },
-    {
-     "name": "Common fibular nerve",
-     "side": "left",
-     "role": "target"
-    },
-    {
-     "name": "Popliteal artery",
-     "side": "left",
-     "role": "vessel"
-    },
-    {
-     "name": "Popliteal vein",
-     "side": "left",
-     "role": "vessel"
-    },
-    {
-     "name": "Long head of biceps femoris",
-     "side": "left",
-     "role": "muscle"
-    },
-    {
-     "name": "Semimembranosus muscle",
-     "side": "left",
-     "role": "muscle"
-    },
-    {
-     "name": "Semitendinosus muscle",
-     "side": "left",
-     "role": "muscle"
-    },
-    {
-     "name": "Femur",
-     "side": "left",
-     "role": "bone"
-    }
-   ],
-   "card": {
-    "target": "Седалищный нерв у деления на большеберцовый и общий малоберцовый (5–7 см выше подколенной складки)",
-    "landmarks": [
-     "Подколенные артерия и вена (глубже и медиальнее нерва)",
-     "Двуглавая мышца бедра латерально",
-     "Полуперепончатая и полусухожильная медиально"
-    ],
-    "danger": [
-     "Подколенные артерия и вена"
-    ],
-    "typicalDepth": "2,5–5 см (у взрослого со средним ИМТ; глубже при ожирении)",
-    "depthSource": "Schiarite L. et al. Rev Esp Anestesiol Reanim 2015;62:565–9 (3,32 ± 0,8 см, n = 62); Shanmugam P.K. et al. Anaesth Pain Intensive Care 2025;29(5):352–9 (нормальный ИМТ 3,2, ожирение 4,1 см; +0,06 см на 1 кг/м²)",
-    "depthCm": [
-     2.5,
-     5
-    ]
-   },
-   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
-   "targetFrac": [
-    0.61,
-    0.53
-   ],
-   "modelDepthCm": 4.3
-  },
-  "SCI_L": {
-   "ru": "Подъягодичная седалищная (вид снизу) слева",
-   "group": "Нижняя конечность",
-   "point": [
-    -0.0808,
-    0.0862,
-    0.1071
-   ],
-   "dir": [
-    -0.3044,
-    -0.6785,
-    0.6686
-   ],
-   "x": -0.0808,
-   "z": 0.1071,
-   "rotateDeg": 0,
-   "tiltDeg": 0,
-   "rockDeg": 0,
-   "depthCm": 8.5,
-   "targetPoint": [
-    -0.0825,
-    0.082,
-    0.1096
-   ],
-   "target": {
-    "name": "Sciatic nerve",
-    "side": "left"
-   },
-   "expect": [
-    {
-     "name": "Sciatic nerve",
-     "side": "left"
-    },
-    {
-     "name": "Gluteus maximus muscle",
-     "side": "left"
-    },
-    {
-     "name": "Long head of biceps femoris",
-     "side": "left"
-    },
-    {
-     "name": "Adductor magnus",
-     "side": "left"
-    },
-    {
-     "name": "Femur",
-     "side": "left"
-    }
-   ],
-   "labels": [
-    {
-     "name": "Sciatic nerve",
-     "side": "left",
-     "role": "target"
-    },
-    {
-     "name": "Gluteus maximus muscle",
-     "side": "left",
-     "role": "muscle"
-    },
-    {
-     "name": "Long head of biceps femoris",
-     "side": "left",
-     "role": "muscle"
-    },
-    {
-     "name": "Adductor magnus",
-     "side": "left",
-     "role": "muscle"
-    },
-    {
-     "name": "Femur",
-     "side": "left",
-     "role": "bone"
-    },
-    {
-     "name": "Inferior gluteal artery",
-     "side": "left",
-     "role": "vessel"
-    }
-   ],
-   "card": {
-    "target": "Седалищный нерв под большой ягодичной мышцей между большим вертелом и седалищным бугром",
-    "landmarks": [
-     "Большая ягодичная мышца",
-     "Большой вертел и седалищный бугор",
-     "Длинная головка двуглавой мышцы бедра"
-    ],
-    "danger": [
-     "Нижняя ягодичная артерия",
-     "Задний кожный нерв бедра"
-    ],
-    "typicalDepth": "3–6 см",
-    "depthCm": [
-     3,
-     6
-    ]
-   },
-   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
-   "targetFrac": [
-    0.47,
     0.48
    ],
    "modelDepthCm": 4.1
