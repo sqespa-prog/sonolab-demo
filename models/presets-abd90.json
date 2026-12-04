@@ -149,11 +149,11 @@
    "rotateDeg": -80,
    "tiltDeg": 0,
    "rockDeg": 0,
-   "depthCm": 5.5,
+   "depthCm": 4,
    "targetPoint": [
-    0.5037,
-    0.1459,
-    -0.07
+    0.5092,
+    0.1466,
+    -0.0714
    ],
    "target": {
     "name": "Right subclavian artery"
@@ -247,10 +247,10 @@
    },
    "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
    "targetFrac": [
-    0.55,
-    0.36
+    0.43,
+    0.42
    ],
-   "modelDepthCm": 2
+   "modelDepthCm": 1.7
   },
   "FEM_R": {
    "ru": "Бедренная / fascia iliaca (паховая складка) справа",
@@ -844,25 +844,25 @@
    "ru": "Надключичная слева",
    "group": "Верхняя конечность и шея",
    "point": [
-    0.5153,
-    0.1454,
-    0.0815
+    0.5164,
+    0.1446,
+    0.0813
    ],
    "dir": [
     0.634,
     0.7039,
     0.3201
    ],
-   "x": 0.5153,
-   "z": 0.0815,
+   "x": 0.5164,
+   "z": 0.0813,
    "rotateDeg": 85,
    "tiltDeg": 0,
    "rockDeg": 0,
    "depthCm": 5,
    "targetPoint": [
-    0.515,
-    0.141,
-    0.0818
+    0.5225,
+    0.1402,
+    0.082
    ],
    "target": {
     "name": "Left subclavian artery"
@@ -952,10 +952,10 @@
    },
    "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
    "targetFrac": [
-    0.47,
-    0.49
+    0.34,
+    0.41
    ],
-   "modelDepthCm": 2.4
+   "modelDepthCm": 2.1
   },
   "FEM_L": {
    "ru": "Бедренная / fascia iliaca (паховая складка) слева",
@@ -2774,8 +2774,8 @@
    "ru": "Подключичная (парасагиттально) справа",
    "group": "Верхняя конечность и шея",
    "point": [
-    0.4512,
-    0.1538,
+    0.4519,
+    0.1532,
     -0.145
    ],
    "dir": [
@@ -2783,16 +2783,16 @@
     0.7912,
     -0.0098
    ],
-   "x": 0.4754,
+   "x": 0.4762,
    "z": -0.1454,
-   "rotateDeg": 90,
+   "rotateDeg": 15,
    "tiltDeg": 0,
    "rockDeg": 0,
    "depthCm": 7,
    "targetPoint": [
-    0.4497,
-    0.1519,
-    -0.1501
+    0.4522,
+    0.1461,
+    -0.1462
    ],
    "target": {
     "name": "Axillary artery",
@@ -2883,10 +2883,10 @@
    },
    "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
    "targetFrac": [
-    0.63,
-    0.6
+    0.38,
+    0.64
    ],
-   "modelDepthCm": 4.2
+   "modelDepthCm": 4.5
   },
   "AX_R": {
    "ru": "Подмышечная справа",
@@ -3007,6 +3007,619 @@
     0.54
    ],
    "modelDepthCm": 1.9
+  },
+  "PECS1_R": {
+   "ru": "PECS I справа (большая — малая грудная)",
+   "group": "Грудная стенка",
+   "point": [
+    0.428,
+    0.1947,
+    -0.1195
+   ],
+   "dir": [
+    0.6108,
+    0.7671,
+    -0.1964
+   ],
+   "x": 0.4415,
+   "z": -0.1238,
+   "rotateDeg": -35,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 4.5,
+   "targetPoint": [
+    0.4271,
+    0.2007,
+    -0.1235
+   ],
+   "target": {
+    "name": "Pectoralis minor muscle",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Pectoralis minor muscle",
+     "side": "right"
+    },
+    {
+     "name": "Sternocostal head of pectoralis major muscle",
+     "side": "right"
+    },
+    {
+     "name": "Pectoralis minor muscle",
+     "side": "right"
+    },
+    {
+     "name": "Pleura"
+    },
+    {
+     "name": "Lateral pectoral nerve",
+     "side": "right"
+    },
+    {
+     "name": "Third rib",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sternocostal head of pectoralis major muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Clavicular head of pectoralis major muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Pectoralis minor muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Pectoral branches of thoraco-acromial artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Lateral pectoral nerve",
+     "side": "right",
+     "role": "nerve"
+    },
+    {
+     "name": "Medial pectoral nerve",
+     "side": "right",
+     "role": "nerve"
+    },
+    {
+     "name": "Second rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Third rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Fourth rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Pleura",
+     "role": "danger"
+    }
+   ],
+   "card": {
+    "target": "Межгрудная плоскость между большой и малой грудными мышцами (латеральный и медиальный грудные нервы)",
+    "landmarks": [
+     "Большая и малая грудные мышцы",
+     "Грудная ветвь грудоакромиальной артерии в межгрудной плоскости",
+     "III ребро и плевра глубже"
+    ],
+    "danger": [
+     "Грудная ветвь грудоакромиальной артерии",
+     "Плевра — пневмоторакс",
+     "Подмышечные сосуды (выше и латеральнее)"
+    ],
+    "typicalDepth": "1–3 см (межгрудная плоскость)",
+    "depthSource": "Учебный диапазон по описаниям блокады (Blanco 2011; NYSORA): плоскость под большой грудной мышцей толщиной 1–2 см у взрослого со средним ИМТ; КТ-измерений в проекте нет",
+    "depthCm": [
+     1,
+     3
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "targetFrac": [
+    0.64,
+    0.38
+   ],
+   "modelDepthCm": 1.7,
+   "marks": [
+    {
+     "ru": "Плоскость PECS I",
+     "kind": "plane",
+     "pts": [
+      [
+       0.4451,
+       0.1915,
+       -0.1102
+      ],
+      [
+       0.4437,
+       0.193,
+       -0.1117
+      ],
+      [
+       0.4419,
+       0.1941,
+       -0.1131
+      ],
+      [
+       0.4399,
+       0.1948,
+       -0.1144
+      ],
+      [
+       0.4376,
+       0.1953,
+       -0.1157
+      ],
+      [
+       0.4354,
+       0.1958,
+       -0.1169
+      ],
+      [
+       0.4331,
+       0.1961,
+       -0.1182
+      ],
+      [
+       0.4308,
+       0.1966,
+       -0.1194
+      ],
+      [
+       0.4285,
+       0.197,
+       -0.1207
+      ],
+      [
+       0.4268,
+       0.1982,
+       -0.1221
+      ],
+      [
+       0.4256,
+       0.1999,
+       -0.1237
+      ],
+      [
+       0.4243,
+       0.2015,
+       -0.1252
+      ],
+      [
+       0.4228,
+       0.203,
+       -0.1267
+      ],
+      [
+       0.4216,
+       0.2047,
+       -0.1283
+      ],
+      [
+       0.4204,
+       0.2065,
+       -0.1299
+      ],
+      [
+       0.419,
+       0.2081,
+       -0.1315
+      ]
+     ]
+    }
+   ]
+  },
+  "PECS2_R": {
+   "ru": "PECS II справа (малая грудная — передняя зубчатая)",
+   "group": "Грудная стенка",
+   "point": [
+    0.422,
+    0.1858,
+    -0.1238
+   ],
+   "dir": [
+    0.6365,
+    0.7694,
+    -0.0543
+   ],
+   "x": 0.4424,
+   "z": -0.1256,
+   "rotateDeg": -30,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 5.5,
+   "targetPoint": [
+    0.4227,
+    0.1851,
+    -0.1232
+   ],
+   "target": {
+    "name": "Serratus anterior muscle",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Serratus anterior muscle",
+     "side": "right"
+    },
+    {
+     "name": "Sternocostal head of pectoralis major muscle",
+     "side": "right"
+    },
+    {
+     "name": "Pectoralis minor muscle",
+     "side": "right"
+    },
+    {
+     "name": "Serratus anterior muscle",
+     "side": "right"
+    },
+    {
+     "name": "Pleura"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sternocostal head of pectoralis major muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Pectoralis minor muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Serratus anterior muscle",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Pectoral branches of thoraco-acromial artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Lateral thoracic artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Long thoracic nerve",
+     "side": "right",
+     "role": "nerve"
+    },
+    {
+     "name": "Third rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Fourth rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Fifth rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Pleura",
+     "role": "danger"
+    }
+   ],
+   "card": {
+    "target": "Плоскость между малой грудной и передней зубчатой мышцами на III–IV ребре (межрёберные T2–T6, длинный грудной и грудоспинной нервы)",
+    "landmarks": [
+     "Большая и малая грудные мышцы",
+     "Передняя зубчатая мышца на рёбрах",
+     "III–IV ребро и плевра"
+    ],
+    "danger": [
+     "Плевра — пневмоторакс",
+     "Латеральная грудная артерия",
+     "Грудная ветвь грудоакромиальной артерии"
+    ],
+    "typicalDepth": "2–4 см (плоскость под малой грудной)",
+    "depthSource": "Учебный диапазон по описаниям блокады (Blanco 2012; NYSORA): под большой и малой грудными мышцами; КТ-измерений в проекте нет",
+    "depthCm": [
+     2,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "targetFrac": [
+    0.47,
+    0.59
+   ],
+   "modelDepthCm": 3.2,
+   "marks": [
+    {
+     "ru": "Плоскость PECS II",
+     "kind": "plane",
+     "pts": [
+      [
+       0.4334,
+       0.1745,
+       -0.1145
+      ],
+      [
+       0.4316,
+       0.1755,
+       -0.1156
+      ],
+      [
+       0.4298,
+       0.1766,
+       -0.1168
+      ],
+      [
+       0.4282,
+       0.178,
+       -0.1181
+      ],
+      [
+       0.4268,
+       0.1798,
+       -0.1194
+      ],
+      [
+       0.4258,
+       0.1819,
+       -0.1206
+      ],
+      [
+       0.4247,
+       0.184,
+       -0.1219
+      ],
+      [
+       0.4235,
+       0.1859,
+       -0.1232
+      ],
+      [
+       0.4223,
+       0.1878,
+       -0.1245
+      ],
+      [
+       0.4214,
+       0.1901,
+       -0.1258
+      ],
+      [
+       0.4206,
+       0.1926,
+       -0.1272
+      ],
+      [
+       0.4196,
+       0.1948,
+       -0.1285
+      ],
+      [
+       0.4185,
+       0.1968,
+       -0.1298
+      ],
+      [
+       0.4171,
+       0.1985,
+       -0.131
+      ],
+      [
+       0.4154,
+       0.1998,
+       -0.1323
+      ],
+      [
+       0.4135,
+       0.2008,
+       -0.1335
+      ]
+     ]
+    }
+   ]
+  },
+  "SAP_R": {
+   "ru": "SAP справа (глубокий: под передней зубчатой, на V ребре)",
+   "group": "Грудная стенка",
+   "point": [
+    0.375,
+    0.12,
+    -0.2144
+   ],
+   "dir": [
+    -0.3369,
+    -0.1535,
+    -0.9289
+   ],
+   "x": 0.3719,
+   "z": -0.223,
+   "rotateDeg": -80,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 3.5,
+   "targetPoint": [
+    0.3828,
+    0.1188,
+    -0.206
+   ],
+   "target": {
+    "name": "Fifth rib",
+    "side": "right",
+    "role": "bone"
+   },
+   "expect": [
+    {
+     "name": "Fifth rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Serratus anterior muscle",
+     "side": "right"
+    },
+    {
+     "name": "Pleura"
+    },
+    {
+     "name": "Long thoracic nerve",
+     "side": "right"
+    },
+    {
+     "name": "Sixth rib",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Serratus anterior muscle",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Latissimus dorsi muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Thoracodorsal artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Lateral thoracic artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Long thoracic nerve",
+     "side": "right",
+     "role": "nerve"
+    },
+    {
+     "name": "Thoracodorsal nerve",
+     "side": "right",
+     "role": "nerve"
+    },
+    {
+     "name": "Fourth rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Fifth rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Sixth rib",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Pleura",
+     "role": "danger"
+    }
+   ],
+   "card": {
+    "target": "Глубокая плоскость передней зубчатой мышцы: между мышцей и наружной поверхностью V ребра по средней подмышечной линии (латеральные кожные ветви T2–T9)",
+    "landmarks": [
+     "Передняя зубчатая мышца",
+     "V ребро (гиперэхогенная линия с тенью)",
+     "Плевра между рёбрами"
+    ],
+    "danger": [
+     "Плевра — пневмоторакс (игла — только на ребро)",
+     "Длинный грудной нерв на поверхности мышцы",
+     "Грудоспинная и латеральная грудная артерии"
+    ],
+    "typicalDepth": "1–3 см (поверхность ребра)",
+    "depthSource": "Учебный диапазон по описаниям блокады (Blanco 2013; NYSORA): передняя зубчатая мышца и V ребро под подкожным слоем; КТ-измерений в проекте нет",
+    "depthCm": [
+     1,
+     3
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "targetFrac": [
+    0.52,
+    0.58
+   ],
+   "modelDepthCm": 2,
+   "marks": [
+    {
+     "ru": "Плоскость SAP (глубокая)",
+     "kind": "plane",
+     "pts": [
+      [
+       0.3949,
+       0.1169,
+       -0.2086
+      ],
+      [
+       0.3933,
+       0.1173,
+       -0.2074
+      ],
+      [
+       0.3909,
+       0.1177,
+       -0.2066
+      ],
+      [
+       0.3886,
+       0.1181,
+       -0.2056
+      ],
+      [
+       0.3864,
+       0.1184,
+       -0.2044
+      ],
+      [
+       0.3846,
+       0.1188,
+       -0.2028
+      ],
+      [
+       0.3824,
+       0.1192,
+       -0.2019
+      ],
+      [
+       0.3769,
+       0.1196,
+       -0.2052
+      ],
+      [
+       0.3757,
+       0.1199,
+       -0.2032
+      ]
+     ]
+    }
+   ]
   }
  }
 }
