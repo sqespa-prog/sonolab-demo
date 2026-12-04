@@ -705,7 +705,7 @@
    "z": -0.02,
    "rotateDeg": 90,
    "tiltDeg": -25.2,
-   "rockDeg": 8.4,
+   "rockDeg": 8.5,
    "depthCm": 14.0,
    "targetPoint": [
     0.147,
@@ -880,19 +880,19 @@
    ],
    "dir": [
     0.0,
-    -0.7266,
-    -0.687
+    -0.7263,
+    -0.6874
    ],
    "x": 0.156,
    "z": -0.055,
    "rotateDeg": 0,
-   "tiltDeg": -0.3,
-   "rockDeg": 1.2,
+   "tiltDeg": -0.2,
+   "rockDeg": 1.1,
    "depthCm": 6.5,
    "targetPoint": [
     0.1561,
-    0.0777,
-    -0.0708
+    0.0776,
+    -0.0706
    ],
    "target": {
     "name": "Quadratus lumborum muscle",
