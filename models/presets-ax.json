@@ -1,0 +1,3160 @@
+{
+ "schema": "sonolab.presets/1",
+ "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+ "pose": "ax",
+ "poseNote": "положения основной позы, перенесённые тем же скелетом (tools/build_pose.py); оставлены только доступные в этой позе",
+ "presets": {
+  "ISB_R": {
+   "ru": "Межлестничная (C6, поперёк) справа",
+   "group": "Верхняя конечность и шея",
+   "point": [
+    0.55,
+    0.1595,
+    -0.0496
+   ],
+   "dir": [
+    0.2001,
+    0.6531,
+    -0.7303
+   ],
+   "x": 0.55,
+   "z": -0.0496,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 2.5,
+   "targetPoint": [
+    0.5506,
+    0.1596,
+    -0.0514
+   ],
+   "target": {
+    "name": "C6 root of brachial plexus",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "C6 root of brachial plexus",
+     "side": "right"
+    },
+    {
+     "name": "C5 root of brachial plexus",
+     "side": "right"
+    },
+    {
+     "name": "Scalenus anterior muscle",
+     "side": "right"
+    },
+    {
+     "name": "Scalenus medius muscle",
+     "side": "right"
+    },
+    {
+     "name": "Sternocleidomastoid muscle",
+     "side": "right"
+    },
+    {
+     "name": "Right common carotid artery"
+    },
+    {
+     "name": "Internal jugular vein",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "C5 root of brachial plexus",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "C6 root of brachial plexus",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Scalenus anterior muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Scalenus medius muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Sternocleidomastoid muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Right common carotid artery",
+     "role": "danger"
+    },
+    {
+     "name": "Internal jugular vein",
+     "side": "right",
+     "role": "danger"
+    },
+    {
+     "name": "Vertebral artery",
+     "side": "right",
+     "role": "danger"
+    },
+    {
+     "name": "Vertebra C6",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Корешки C5–C6 между передней и средней лестничными мышцами",
+    "landmarks": [
+     "Передняя и средняя лестничные мышцы («светофор» корешков)",
+     "Грудино-ключично-сосцевидная мышца поверх",
+     "Поперечный отросток C6 (бугорок Шассеньяка)"
+    ],
+    "danger": [
+     "Общая сонная артерия и внутренняя яремная вена (медиальнее)",
+     "Позвоночная артерия",
+     "Диафрагмальный нерв на передней лестничной мышце, в 2 мм от корешка C5 — парез диафрагмы"
+    ],
+    "typicalDepth": "1–2 см",
+    "depthCm": [
+     1,
+     2
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    -0.056,
+    -0.0366,
+    -0.9978
+   ],
+   "targetFrac": [
+    0.47,
+    0.48
+   ],
+   "modelDepthCm": 1.2
+  },
+  "FEM_R": {
+   "ru": "Бедренная / fascia iliaca (паховая складка) справа",
+   "group": "Тазобедренный сустав и пах",
+   "point": [
+    -0.0258,
+    0.208,
+    -0.0881
+   ],
+   "dir": [
+    0.088,
+    0.9911,
+    0.0995
+   ],
+   "x": -0.0258,
+   "z": -0.0881,
+   "rotateDeg": 0,
+   "tiltDeg": 10,
+   "rockDeg": 0,
+   "depthCm": 4.5,
+   "targetPoint": [
+    -0.0213,
+    0.2099,
+    -0.0929
+   ],
+   "target": {
+    "name": "Femoral nerve",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Femoral nerve",
+     "side": "right"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "right"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "right"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "right"
+    },
+    {
+     "name": "Iliopsoas fascia",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Femoral nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Fascia iliaca",
+     "side": "right",
+     "role": "fascia"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Sartorius muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Femur",
+     "side": "right",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Бедренный нерв под подвздошной фасцией латеральнее артерии (fascia iliaca — плоскость под фасцией)",
+    "landmarks": [
+     "Бедренная артерия (медиальнее нерва)",
+     "Подвздошная фасция и подвздошно-поясничная мышца",
+     "Портняжная мышца — латеральнее кадра (у паховой складки — в 2,5–3 см от артерии; видна в положении FICB)"
+    ],
+    "danger": [
+     "Бедренная артерия и вена",
+     "Глубокая артерия бедра (ветвление ниже)"
+    ],
+    "typicalDepth": "2–4 см",
+    "depthCm": [
+     2,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    -1
+   ],
+   "noLabel": [
+    "Iliopsoas fascia"
+   ],
+   "targetFrac": [
+    0.36,
+    0.48
+   ],
+   "modelDepthCm": 2.2
+  },
+  "FICB_R": {
+   "ru": "Под подвздошной фасцией, инфраингвинальная (FICB) справа",
+   "group": "Тазобедренный сустав и пах",
+   "point": [
+    -0.0258,
+    0.208,
+    -0.1011
+   ],
+   "dir": [
+    0.0147,
+    0.9998,
+    0.0134
+   ],
+   "x": -0.0258,
+   "z": -0.1011,
+   "rotateDeg": 0,
+   "tiltDeg": 4,
+   "rockDeg": 0,
+   "depthCm": 4.5,
+   "targetPoint": [
+    -0.0236,
+    0.2052,
+    -0.1046
+   ],
+   "target": {
+    "name": "Iliacus muscle",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Iliacus muscle",
+     "side": "right"
+    },
+    {
+     "name": "Sartorius muscle",
+     "side": "right"
+    },
+    {
+     "name": "Iliopsoas fascia",
+     "side": "right"
+    },
+    {
+     "name": "Femoral nerve",
+     "side": "right"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "right"
+    },
+    {
+     "name": "Lateral circumflex femoral veins",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sartorius muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Fascia iliaca",
+     "side": "right",
+     "role": "fascia"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Femoral nerve",
+     "side": "right",
+     "role": "nerve"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Lateral circumflex femoral veins",
+     "side": "right",
+     "role": "danger"
+    },
+    {
+     "name": "Lateral circumflex femoral artery",
+     "side": "right",
+     "role": "danger"
+    }
+   ],
+   "card": {
+    "target": "Плоскость под подвздошной фасцией над подвздошной мышцей, латеральнее бедренного нерва (раствор распространяется медиально к нерву)",
+    "landmarks": [
+     "Портняжная мышца латерально и поверхностно",
+     "Подвздошная фасция над подвздошной мышцей",
+     "Бедренный нерв и артерия медиально (у края кадра)"
+    ],
+    "danger": [
+     "Бедренная артерия (медиально)",
+     "Латеральные огибающие бедренную кость сосуды"
+    ],
+    "typicalDepth": "1,5–4 см",
+    "depthSource": "Учебный диапазон по описаниям блокады (Dolan 2008; NYSORA): подвздошная фасция под портняжной мышцей и широкой фасцией; КТ-измерений в проекте нет",
+    "depthCm": [
+     1.5,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    -1
+   ],
+   "noLabel": [
+    "Iliopsoas fascia"
+   ],
+   "targetFrac": [
+    0.41,
+    0.6
+   ],
+   "modelDepthCm": 2.7
+  },
+  "ADD_R": {
+   "ru": "Приводящий канал (середина бедра) справа",
+   "group": "Нижняя конечность",
+   "point": [
+    -0.2235,
+    0.1925,
+    -0.0957
+   ],
+   "dir": [
+    -0.1038,
+    0.7903,
+    0.6038
+   ],
+   "x": -0.2235,
+   "z": -0.0957,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 6,
+   "targetPoint": [
+    -0.223,
+    0.1987,
+    -0.0986
+   ],
+   "target": {
+    "name": "Femoral artery",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Femoral artery",
+     "side": "right"
+    },
+    {
+     "name": "Sartorius muscle",
+     "side": "right"
+    },
+    {
+     "name": "Vastus medialis muscle",
+     "side": "right"
+    },
+    {
+     "name": "Saphenous nerve",
+     "side": "right"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "right"
+    },
+    {
+     "name": "Adductor longus",
+     "side": "right"
+    },
+    {
+     "name": "Adductor magnus",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Saphenous nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Sartorius muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Vastus medialis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Adductor longus",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Adductor magnus",
+     "side": "right",
+     "role": "muscle"
+    }
+   ],
+   "card": {
+    "target": "Подкожный нерв рядом с бедренной артерией под портняжной мышцей (плоскость канала)",
+    "landmarks": [
+     "Портняжная мышца — «крыша» канала",
+     "Бедренная артерия и вена",
+     "Медиальная широкая и длинная/большая приводящие мышцы"
+    ],
+    "danger": [
+     "Бедренная артерия и вена"
+    ],
+    "typicalDepth": "2–4 см",
+    "depthCm": [
+     2,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    -1
+   ],
+   "targetFrac": [
+    0.35,
+    0.5
+   ],
+   "modelDepthCm": 3
+  },
+  "POP_R": {
+   "ru": "Подколенная седалищная (вид снизу) справа",
+   "group": "Нижняя конечность",
+   "point": [
+    -0.3556,
+    0.1243,
+    -0.1436
+   ],
+   "dir": [
+    0.0698,
+    -0.9976,
+    0
+   ],
+   "x": -0.3556,
+   "z": -0.1436,
+   "rotateDeg": 0,
+   "tiltDeg": -8,
+   "rockDeg": 14,
+   "depthCm": 8,
+   "targetPoint": [
+    -0.353,
+    0.1221,
+    -0.1452
+   ],
+   "target": {
+    "name": "Tibial nerve",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Tibial nerve",
+     "side": "right"
+    },
+    {
+     "name": "Common fibular nerve",
+     "side": "right"
+    },
+    {
+     "name": "Popliteal artery",
+     "side": "right"
+    },
+    {
+     "name": "Popliteal vein",
+     "side": "right"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "right"
+    },
+    {
+     "name": "Semimembranosus muscle",
+     "side": "right"
+    },
+    {
+     "name": "Femur",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sciatic nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Tibial nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Common fibular nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Popliteal artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Popliteal vein",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Semimembranosus muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Semitendinosus muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Femur",
+     "side": "right",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Седалищный нерв у деления на большеберцовый и общий малоберцовый (5–7 см выше подколенной складки)",
+    "landmarks": [
+     "Подколенные артерия и вена (глубже и медиальнее нерва)",
+     "Двуглавая мышца бедра латерально",
+     "Полуперепончатая и полусухожильная медиально"
+    ],
+    "danger": [
+     "Подколенные артерия и вена"
+    ],
+    "typicalDepth": "2,5–5 см (у взрослого со средним ИМТ; глубже при ожирении)",
+    "depthSource": "Schiarite L. et al. Rev Esp Anestesiol Reanim 2015;62:565–9 (3,32 ± 0,8 см, n = 62); Shanmugam P.K. et al. Anaesth Pain Intensive Care 2025;29(5):352–9 (нормальный ИМТ 3,2, ожирение 4,1 см; +0,06 см на 1 кг/м²)",
+    "depthCm": [
+     2.5,
+     5
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    -1
+   ],
+   "targetFrac": [
+    0.48,
+    0.52
+   ],
+   "modelDepthCm": 4.1
+  },
+  "SCI_R": {
+   "ru": "Подъягодичная седалищная (вид снизу) справа",
+   "group": "Нижняя конечность",
+   "point": [
+    -0.0645,
+    0.0858,
+    -0.117
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "x": -0.0645,
+   "z": -0.117,
+   "rotateDeg": 0,
+   "tiltDeg": -19,
+   "rockDeg": 20,
+   "depthCm": 10.5,
+   "targetPoint": [
+    -0.0653,
+    0.079,
+    -0.1031
+   ],
+   "target": {
+    "name": "Sciatic nerve",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Sciatic nerve",
+     "side": "right"
+    },
+    {
+     "name": "Gluteus maximus muscle",
+     "side": "right"
+    },
+    {
+     "name": "Quadratus femoris muscle",
+     "side": "right"
+    },
+    {
+     "name": "Hip bone",
+     "side": "right"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "right"
+    },
+    {
+     "name": "Femur",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sciatic nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Gluteus maximus muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Quadratus femoris muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Adductor magnus",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Hip bone",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Femur",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Inferior gluteal artery",
+     "side": "right",
+     "role": "vessel"
+    }
+   ],
+   "card": {
+    "target": "Седалищный нерв под большой ягодичной мышцей между большим вертелом и седалищным бугром",
+    "landmarks": [
+     "Большая ягодичная мышца над нервом, квадратная мышца бедра под ним",
+     "Седалищный бугор у медиального края кадра, бедренная кость латерально и глубже",
+     "Большой вертел — выше и латеральнее, в кадр 4 см вместе с нервом не входит (виден конвексным датчиком)"
+    ],
+    "danger": [
+     "Нижняя ягодичная артерия",
+     "Задний кожный нерв бедра"
+    ],
+    "typicalDepth": "3–6 см",
+    "depthCm": [
+     3,
+     6
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    -1
+   ],
+   "targetFrac": [
+    0.64,
+    0.51
+   ],
+   "modelDepthCm": 5.3
+  },
+  "ISB_L": {
+   "ru": "Межлестничная (C6, поперёк) слева",
+   "group": "Верхняя конечность и шея",
+   "point": [
+    0.553,
+    0.1587,
+    0.0487
+   ],
+   "dir": [
+    0.1909,
+    0.4391,
+    0.8779
+   ],
+   "x": 0.553,
+   "z": 0.0487,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 3,
+   "targetPoint": [
+    0.5533,
+    0.1604,
+    0.0498
+   ],
+   "target": {
+    "name": "C6 root of brachial plexus",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "C6 root of brachial plexus",
+     "side": "left"
+    },
+    {
+     "name": "C5 root of brachial plexus",
+     "side": "left"
+    },
+    {
+     "name": "Scalenus anterior muscle",
+     "side": "left"
+    },
+    {
+     "name": "Scalenus medius muscle",
+     "side": "left"
+    },
+    {
+     "name": "Sternocleidomastoid muscle",
+     "side": "left"
+    },
+    {
+     "name": "Left common carotid artery"
+    },
+    {
+     "name": "Internal jugular vein",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "C5 root of brachial plexus",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "C6 root of brachial plexus",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Scalenus anterior muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Scalenus medius muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Sternocleidomastoid muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Left common carotid artery",
+     "role": "danger"
+    },
+    {
+     "name": "Internal jugular vein",
+     "side": "left",
+     "role": "danger"
+    },
+    {
+     "name": "Vertebral artery",
+     "side": "left",
+     "role": "danger"
+    },
+    {
+     "name": "Vertebra C6",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Корешки C5–C6 между передней и средней лестничными мышцами",
+    "landmarks": [
+     "Передняя и средняя лестничные мышцы («светофор» корешков)",
+     "Грудино-ключично-сосцевидная мышца поверх",
+     "Поперечный отросток C6 (бугорок Шассеньяка)"
+    ],
+    "danger": [
+     "Общая сонная артерия и внутренняя яремная вена (медиальнее)",
+     "Позвоночная артерия",
+     "Диафрагмальный нерв на передней лестничной мышце, в 2 мм от корешка C5 — парез диафрагмы"
+    ],
+    "typicalDepth": "1–2 см",
+    "depthCm": [
+     1,
+     2
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    1
+   ],
+   "targetFrac": [
+    0.47,
+    0.46
+   ],
+   "modelDepthCm": 1.4
+  },
+  "SCB_L": {
+   "ru": "Надключичная слева",
+   "group": "Верхняя конечность и шея",
+   "point": [
+    0.5152,
+    0.1453,
+    0.0817
+   ],
+   "dir": [
+    0.634,
+    0.7039,
+    0.3201
+   ],
+   "x": 0.5152,
+   "z": 0.0817,
+   "rotateDeg": 80,
+   "tiltDeg": -5,
+   "rockDeg": 0,
+   "depthCm": 5,
+   "targetPoint": [
+    0.5192,
+    0.1396,
+    0.0802
+   ],
+   "target": {
+    "name": "Left subclavian artery"
+   },
+   "expect": [
+    {
+     "name": "Left subclavian artery"
+    },
+    {
+     "name": "Inferior trunk of brachial plexus",
+     "side": "left"
+    },
+    {
+     "name": "First rib",
+     "side": "left"
+    },
+    {
+     "name": "Middle trunk of brachial plexus",
+     "side": "left"
+    },
+    {
+     "name": "Pleura"
+    },
+    {
+     "name": "Superior trunk of brachial plexus",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Superior trunk of brachial plexus",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Middle trunk of brachial plexus",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Inferior trunk of brachial plexus",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Left subclavian artery",
+     "role": "vessel"
+    },
+    {
+     "name": "First rib",
+     "side": "left",
+     "role": "bone"
+    },
+    {
+     "name": "Pleura",
+     "role": "danger"
+    },
+    {
+     "name": "Scalenus anterior muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Scalenus medius muscle",
+     "side": "left",
+     "role": "muscle"
+    }
+   ],
+   "card": {
+    "target": "Стволы/деления плечевого сплетения («гроздь») латеральнее и поверхностнее подключичной артерии",
+    "landmarks": [
+     "Подключичная артерия на I ребре",
+     "I ребро с акустической тенью",
+     "Плевра глубже ребра"
+    ],
+    "danger": [
+     "Плевра — пневмоторакс",
+     "Подключичная артерия",
+     "Поперечная артерия шеи"
+    ],
+    "typicalDepth": "1,5–3,5 см",
+    "depthSource": "КТ TotalSegmentator v2.0.1 (CC BY 4.0), мужчины 44–46 лет: стенка подключичной артерии на I ребре 17–30 мм под кожей (s0263 25–26, s0021 17–30; docs/anatcheck/neck_ct.json, tools/anatcheck/ct_neck_measure.py); УЗИ-измерений глубины у взрослых не найдено",
+    "depthCm": [
+     1.5,
+     3.5
+    ],
+    "depthNote": "У худощавого или среднего пациента на реальном УЗИ сплетение над I ребром обычно на 1,3–1,6 см — мельче, чем в модели (≈ 2,3–2,4 см): у модели нет поправки на телосложение"
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    1,
+    0,
+    0
+   ],
+   "targetFrac": [
+    0.37,
+    0.47
+   ],
+   "modelDepthCm": 2.4
+  },
+  "FEM_L": {
+   "ru": "Бедренная / fascia iliaca (паховая складка) слева",
+   "group": "Тазобедренный сустав и пах",
+   "point": [
+    -0.0258,
+    0.208,
+    0.0881
+   ],
+   "dir": [
+    0.088,
+    0.9912,
+    -0.0993
+   ],
+   "x": -0.0258,
+   "z": 0.0881,
+   "rotateDeg": 0,
+   "tiltDeg": 10,
+   "rockDeg": 0,
+   "depthCm": 4.5,
+   "targetPoint": [
+    -0.0213,
+    0.2099,
+    0.093
+   ],
+   "target": {
+    "name": "Femoral nerve",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Femoral nerve",
+     "side": "left"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "left"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "left"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Femoral nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Fascia iliaca",
+     "side": "left",
+     "role": "fascia"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Sartorius muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Femur",
+     "side": "left",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Бедренный нерв под подвздошной фасцией латеральнее артерии (fascia iliaca — плоскость под фасцией)",
+    "landmarks": [
+     "Бедренная артерия (медиальнее нерва)",
+     "Подвздошная фасция и подвздошно-поясничная мышца",
+     "Портняжная мышца — латеральнее кадра (у паховой складки — в 2,5–3 см от артерии; видна в положении FICB)"
+    ],
+    "danger": [
+     "Бедренная артерия и вена",
+     "Глубокая артерия бедра (ветвление ниже)"
+    ],
+    "typicalDepth": "2–4 см",
+    "depthCm": [
+     2,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    1
+   ],
+   "noLabel": [
+    "Iliopsoas fascia"
+   ],
+   "targetFrac": [
+    0.64,
+    0.48
+   ],
+   "modelDepthCm": 2.2
+  },
+  "FICB_L": {
+   "ru": "Под подвздошной фасцией, инфраингвинальная (FICB) слева",
+   "group": "Тазобедренный сустав и пах",
+   "point": [
+    -0.0258,
+    0.208,
+    0.1011
+   ],
+   "dir": [
+    0.0148,
+    0.9998,
+    -0.0134
+   ],
+   "x": -0.0258,
+   "z": 0.1011,
+   "rotateDeg": 0,
+   "tiltDeg": 4,
+   "rockDeg": 0,
+   "depthCm": 4.5,
+   "targetPoint": [
+    -0.0235,
+    0.2049,
+    0.1052
+   ],
+   "target": {
+    "name": "Iliacus muscle",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Iliacus muscle",
+     "side": "left"
+    },
+    {
+     "name": "Sartorius muscle",
+     "side": "left"
+    },
+    {
+     "name": "Femoral nerve",
+     "side": "left"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "left"
+    },
+    {
+     "name": "Lateral circumflex femoral veins",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sartorius muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Fascia iliaca",
+     "side": "left",
+     "role": "fascia"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Femoral nerve",
+     "side": "left",
+     "role": "nerve"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Lateral circumflex femoral veins",
+     "side": "left",
+     "role": "danger"
+    },
+    {
+     "name": "Lateral circumflex femoral artery",
+     "side": "left",
+     "role": "danger"
+    }
+   ],
+   "card": {
+    "target": "Плоскость под подвздошной фасцией над подвздошной мышцей, латеральнее бедренного нерва (раствор распространяется медиально к нерву)",
+    "landmarks": [
+     "Портняжная мышца латерально и поверхностно",
+     "Подвздошная фасция над подвздошной мышцей",
+     "Бедренный нерв и артерия медиально (у края кадра)"
+    ],
+    "danger": [
+     "Бедренная артерия (медиально)",
+     "Латеральные огибающие бедренную кость сосуды"
+    ],
+    "typicalDepth": "1,5–4 см",
+    "depthSource": "Учебный диапазон по описаниям блокады (Dolan 2008; NYSORA): подвздошная фасция под портняжной мышцей и широкой фасцией; КТ-измерений в проекте нет",
+    "depthCm": [
+     1.5,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    1
+   ],
+   "noLabel": [
+    "Iliopsoas fascia"
+   ],
+   "targetFrac": [
+    0.61,
+    0.6
+   ],
+   "modelDepthCm": 2.7
+  },
+  "ADD_L": {
+   "ru": "Приводящий канал (середина бедра) слева",
+   "group": "Нижняя конечность",
+   "point": [
+    -0.2235,
+    0.1925,
+    0.0957
+   ],
+   "dir": [
+    -0.1031,
+    0.7903,
+    -0.604
+   ],
+   "x": -0.2235,
+   "z": 0.0957,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 6,
+   "targetPoint": [
+    -0.223,
+    0.1985,
+    0.099
+   ],
+   "target": {
+    "name": "Femoral artery",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Femoral artery",
+     "side": "left"
+    },
+    {
+     "name": "Sartorius muscle",
+     "side": "left"
+    },
+    {
+     "name": "Vastus medialis muscle",
+     "side": "left"
+    },
+    {
+     "name": "Saphenous nerve",
+     "side": "left"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "left"
+    },
+    {
+     "name": "Adductor longus",
+     "side": "left"
+    },
+    {
+     "name": "Adductor magnus",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Saphenous nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Sartorius muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Vastus medialis muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Adductor longus",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Adductor magnus",
+     "side": "left",
+     "role": "muscle"
+    }
+   ],
+   "card": {
+    "target": "Подкожный нерв рядом с бедренной артерией под портняжной мышцей (плоскость канала)",
+    "landmarks": [
+     "Портняжная мышца — «крыша» канала",
+     "Бедренная артерия и вена",
+     "Медиальная широкая и длинная/большая приводящие мышцы"
+    ],
+    "danger": [
+     "Бедренная артерия и вена"
+    ],
+    "typicalDepth": "2–4 см",
+    "depthCm": [
+     2,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    1
+   ],
+   "targetFrac": [
+    0.66,
+    0.5
+   ],
+   "modelDepthCm": 3
+  },
+  "POP_L": {
+   "ru": "Подколенная седалищная (вид снизу) слева",
+   "group": "Нижняя конечность",
+   "point": [
+    -0.3556,
+    0.1243,
+    0.1436
+   ],
+   "dir": [
+    0.0698,
+    -0.9976,
+    0
+   ],
+   "x": -0.3556,
+   "z": 0.1436,
+   "rotateDeg": 0,
+   "tiltDeg": -8,
+   "rockDeg": -14,
+   "depthCm": 8,
+   "targetPoint": [
+    -0.3531,
+    0.1223,
+    0.1451
+   ],
+   "target": {
+    "name": "Tibial nerve",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Tibial nerve",
+     "side": "left"
+    },
+    {
+     "name": "Common fibular nerve",
+     "side": "left"
+    },
+    {
+     "name": "Popliteal artery",
+     "side": "left"
+    },
+    {
+     "name": "Popliteal vein",
+     "side": "left"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "left"
+    },
+    {
+     "name": "Semimembranosus muscle",
+     "side": "left"
+    },
+    {
+     "name": "Femur",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sciatic nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Tibial nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Common fibular nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Popliteal artery",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Popliteal vein",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Semimembranosus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Semitendinosus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Femur",
+     "side": "left",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Седалищный нерв у деления на большеберцовый и общий малоберцовый (5–7 см выше подколенной складки)",
+    "landmarks": [
+     "Подколенные артерия и вена (глубже и медиальнее нерва)",
+     "Двуглавая мышца бедра латерально",
+     "Полуперепончатая и полусухожильная медиально"
+    ],
+    "danger": [
+     "Подколенные артерия и вена"
+    ],
+    "typicalDepth": "2,5–5 см (у взрослого со средним ИМТ; глубже при ожирении)",
+    "depthSource": "Schiarite L. et al. Rev Esp Anestesiol Reanim 2015;62:565–9 (3,32 ± 0,8 см, n = 62); Shanmugam P.K. et al. Anaesth Pain Intensive Care 2025;29(5):352–9 (нормальный ИМТ 3,2, ожирение 4,1 см; +0,06 см на 1 кг/м²)",
+    "depthCm": [
+     2.5,
+     5
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    1
+   ],
+   "targetFrac": [
+    0.52,
+    0.52
+   ],
+   "modelDepthCm": 4.2
+  },
+  "SCI_L": {
+   "ru": "Подъягодичная седалищная (вид снизу) слева",
+   "group": "Нижняя конечность",
+   "point": [
+    -0.0645,
+    0.0867,
+    0.1177
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "x": -0.0645,
+   "z": 0.1177,
+   "rotateDeg": 0,
+   "tiltDeg": -19,
+   "rockDeg": -20,
+   "depthCm": 10.5,
+   "targetPoint": [
+    -0.0638,
+    0.0821,
+    0.1143
+   ],
+   "target": {
+    "name": "Sciatic nerve",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Sciatic nerve",
+     "side": "left"
+    },
+    {
+     "name": "Gluteus maximus muscle",
+     "side": "left"
+    },
+    {
+     "name": "Quadratus femoris muscle",
+     "side": "left"
+    },
+    {
+     "name": "Hip bone",
+     "side": "left"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "left"
+    },
+    {
+     "name": "Femur",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Sciatic nerve",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Gluteus maximus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Quadratus femoris muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Long head of biceps femoris",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Adductor magnus",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Hip bone",
+     "side": "left",
+     "role": "bone"
+    },
+    {
+     "name": "Femur",
+     "side": "left",
+     "role": "bone"
+    },
+    {
+     "name": "Inferior gluteal artery",
+     "side": "left",
+     "role": "vessel"
+    }
+   ],
+   "card": {
+    "target": "Седалищный нерв под большой ягодичной мышцей между большим вертелом и седалищным бугром",
+    "landmarks": [
+     "Большая ягодичная мышца над нервом, квадратная мышца бедра под ним",
+     "Седалищный бугор у медиального края кадра, бедренная кость латерально и глубже",
+     "Большой вертел — выше и латеральнее, в кадр 4 см вместе с нервом не входит (виден конвексным датчиком)"
+    ],
+    "danger": [
+     "Нижняя ягодичная артерия",
+     "Задний кожный нерв бедра"
+    ],
+    "typicalDepth": "3–6 см",
+    "depthCm": [
+     3,
+     6
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    1
+   ],
+   "targetFrac": [
+    0.63,
+    0.52
+   ],
+   "modelDepthCm": 5.4
+  },
+  "TAP_R": {
+   "ru": "TAP, средняя подмышечная линия справа",
+   "group": "Передняя брюшная стенка",
+   "point": [
+    0.1557,
+    0.1508,
+    -0.1168
+   ],
+   "dir": [
+    0.0053,
+    0.0023,
+    -1
+   ],
+   "x": 0.1557,
+   "z": -0.1168,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 6.5,
+   "targetPoint": [
+    0.156,
+    0.1492,
+    -0.118
+   ],
+   "target": {
+    "name": "Transversus abdominis muscle",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "right"
+    },
+    {
+     "name": "External abdominal oblique muscle",
+     "side": "right"
+    },
+    {
+     "name": "Internal abdominal oblique muscle",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "External abdominal oblique muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Internal abdominal oblique muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "right",
+     "role": "target"
+    }
+   ],
+   "card": {
+    "target": "Плоскость между внутренней косой и поперечной мышцами живота",
+    "landmarks": [
+     "Наружная косая мышца",
+     "Внутренняя косая мышца (самая толстая)",
+     "Поперечная мышца живота и брюшина под ней"
+    ],
+    "danger": [
+     "Брюшина и кишка",
+     "Печень (при высоком доступе)"
+    ],
+    "typicalDepth": "2–4 см (до плоскости; подкожный слой 1,5–2,5 см при ИМТ 25–30)",
+    "depthSource": "Kiefer N. et al. BMC Anesthesiol 2016;16:126 (средняя подмышечная линия, ИМТ 25 ± 6: кожа → поперечная мышца 2,9–3,0 см, кожа → наружная косая 1,8–2,0 см)",
+    "depthCm": [
+     2,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    1,
+    0
+   ],
+   "targetFrac": [
+    0.46,
+    0.55
+   ],
+   "modelDepthCm": 3.6,
+   "marks": [
+    {
+     "ru": "Плоскость TAP",
+     "kind": "plane",
+     "pts": [
+      [
+       0.1595,
+       0.1317,
+       -0.1171
+      ],
+      [
+       0.1588,
+       0.1353,
+       -0.1175
+      ],
+      [
+       0.1584,
+       0.1374,
+       -0.1175
+      ],
+      [
+       0.1579,
+       0.1397,
+       -0.118
+      ],
+      [
+       0.1574,
+       0.1422,
+       -0.1185
+      ],
+      [
+       0.1569,
+       0.1448,
+       -0.1186
+      ],
+      [
+       0.1564,
+       0.1472,
+       -0.1184
+      ],
+      [
+       0.156,
+       0.1495,
+       -0.1183
+      ],
+      [
+       0.1555,
+       0.1521,
+       -0.1184
+      ],
+      [
+       0.155,
+       0.1545,
+       -0.1183
+      ],
+      [
+       0.1546,
+       0.1567,
+       -0.1186
+      ],
+      [
+       0.154,
+       0.1595,
+       -0.1189
+      ],
+      [
+       0.1535,
+       0.162,
+       -0.1184
+      ],
+      [
+       0.153,
+       0.1643,
+       -0.1181
+      ],
+      [
+       0.1526,
+       0.1667,
+       -0.1178
+      ],
+      [
+       0.1521,
+       0.1692,
+       -0.1174
+      ]
+     ]
+    }
+   ]
+  },
+  "TAP_L": {
+   "ru": "TAP, средняя подмышечная линия слева",
+   "group": "Передняя брюшная стенка",
+   "point": [
+    0.1557,
+    0.1508,
+    0.117
+   ],
+   "dir": [
+    0.0079,
+    0.0035,
+    1
+   ],
+   "x": 0.1557,
+   "z": 0.117,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 6.5,
+   "targetPoint": [
+    0.1561,
+    0.149,
+    0.118
+   ],
+   "target": {
+    "name": "Transversus abdominis muscle",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "left"
+    },
+    {
+     "name": "External abdominal oblique muscle",
+     "side": "left"
+    },
+    {
+     "name": "Internal abdominal oblique muscle",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "External abdominal oblique muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Internal abdominal oblique muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "left",
+     "role": "target"
+    }
+   ],
+   "card": {
+    "target": "Плоскость между внутренней косой и поперечной мышцами живота",
+    "landmarks": [
+     "Наружная косая мышца",
+     "Внутренняя косая мышца (самая толстая)",
+     "Поперечная мышца живота и брюшина под ней"
+    ],
+    "danger": [
+     "Брюшина и кишка",
+     "Селезёнка (при высоком доступе)"
+    ],
+    "typicalDepth": "2–4 см (до плоскости; подкожный слой 1,5–2,5 см при ИМТ 25–30)",
+    "depthSource": "Kiefer N. et al. BMC Anesthesiol 2016;16:126 (средняя подмышечная линия, ИМТ 25 ± 6: кожа → поперечная мышца 2,9–3,0 см, кожа → наружная косая 1,8–2,0 см)",
+    "depthCm": [
+     2,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    1,
+    0
+   ],
+   "targetFrac": [
+    0.55,
+    0.55
+   ],
+   "modelDepthCm": 3.6,
+   "marks": [
+    {
+     "ru": "Плоскость TAP",
+     "kind": "plane",
+     "pts": [
+      [
+       0.1521,
+       0.1692,
+       0.1179
+      ],
+      [
+       0.1526,
+       0.1667,
+       0.1183
+      ],
+      [
+       0.1531,
+       0.1643,
+       0.1187
+      ],
+      [
+       0.1535,
+       0.162,
+       0.119
+      ],
+      [
+       0.154,
+       0.1593,
+       0.1193
+      ],
+      [
+       0.1545,
+       0.1568,
+       0.1189
+      ],
+      [
+       0.155,
+       0.1545,
+       0.1186
+      ],
+      [
+       0.1555,
+       0.1521,
+       0.1186
+      ],
+      [
+       0.156,
+       0.1495,
+       0.1184
+      ],
+      [
+       0.1564,
+       0.1472,
+       0.1184
+      ],
+      [
+       0.1569,
+       0.1448,
+       0.1187
+      ],
+      [
+       0.1574,
+       0.1422,
+       0.1185
+      ],
+      [
+       0.1579,
+       0.1397,
+       0.118
+      ],
+      [
+       0.1584,
+       0.1374,
+       0.1176
+      ],
+      [
+       0.1588,
+       0.1353,
+       0.1175
+      ],
+      [
+       0.1595,
+       0.1317,
+       0.1171
+      ]
+     ]
+    }
+   ]
+  },
+  "TAP_SC_R": {
+   "ru": "TAP подрёберный справа",
+   "group": "Передняя брюшная стенка",
+   "point": [
+    0.2424,
+    0.2442,
+    -0.0648
+   ],
+   "dir": [
+    0.1132,
+    0.9889,
+    -0.0966
+   ],
+   "x": 0.2424,
+   "z": -0.0648,
+   "rotateDeg": -25,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 6,
+   "targetPoint": [
+    0.2427,
+    0.2452,
+    -0.0652
+   ],
+   "target": {
+    "name": "Transversus abdominis muscle",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "right"
+    },
+    {
+     "name": "Rectus abdominis muscle",
+     "side": "right"
+    },
+    {
+     "name": "Costal cartilage of eighth rib",
+     "side": "right"
+    },
+    {
+     "name": "Liver"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Rectus abdominis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Internal abdominal oblique muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Costal cartilage of eighth rib",
+     "side": "right",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Плоскость между прямой (или внутренней косой) и поперечной мышцами под рёберной дугой",
+    "landmarks": [
+     "Рёберная дуга",
+     "Прямая мышца живота",
+     "Поперечная мышца живота"
+    ],
+    "danger": [
+     "Брюшина",
+     "Печень",
+     "Верхние надчревные сосуды"
+    ],
+    "typicalDepth": "1–4,5 см (глубже при выраженной подкожной клетчатке)",
+    "depthCm": [
+     1,
+     4.5
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0.3714,
+    0,
+    0.9285
+   ],
+   "targetFrac": [
+    0.49,
+    0.53
+   ],
+   "modelDepthCm": 3.2,
+   "marks": [
+    {
+     "ru": "Плоскость TAP",
+     "kind": "plane",
+     "pts": [
+      [
+       0.2488,
+       0.2389,
+       -0.0788
+      ],
+      [
+       0.248,
+       0.2406,
+       -0.0769
+      ],
+      [
+       0.2471,
+       0.2421,
+       -0.0748
+      ],
+      [
+       0.2461,
+       0.2437,
+       -0.0727
+      ],
+      [
+       0.2452,
+       0.245,
+       -0.0705
+      ],
+      [
+       0.2443,
+       0.2462,
+       -0.0684
+      ],
+      [
+       0.2432,
+       0.247,
+       -0.0662
+      ],
+      [
+       0.2422,
+       0.247,
+       -0.0639
+      ],
+      [
+       0.241,
+       0.246,
+       -0.0615
+      ],
+      [
+       0.2397,
+       0.2447,
+       -0.0592
+      ],
+      [
+       0.2385,
+       0.2436,
+       -0.0568
+      ],
+      [
+       0.2373,
+       0.2424,
+       -0.0544
+      ],
+      [
+       0.2361,
+       0.2413,
+       -0.052
+      ],
+      [
+       0.2349,
+       0.2406,
+       -0.0496
+      ],
+      [
+       0.2337,
+       0.24,
+       -0.0473
+      ]
+     ]
+    }
+   ]
+  },
+  "PENGR": {
+   "ru": "PENG справа — вдоль паховой связки, над ПЛВ",
+   "group": "Тазобедренный сустав и пах",
+   "point": [
+    0.0009,
+    0.1846,
+    -0.0762
+   ],
+   "dir": [
+    -0.1867,
+    0.9715,
+    -0.1461
+   ],
+   "x": 0.0009,
+   "z": -0.0762,
+   "rotateDeg": -35,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 8,
+   "targetPoint": [
+    -0.0002,
+    0.1816,
+    -0.0738
+   ],
+   "target": {
+    "name": "Tendon of psoas major",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Tendon of psoas major",
+     "side": "right"
+    },
+    {
+     "name": "Hip bone",
+     "side": "right"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "right"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "right"
+    },
+    {
+     "name": "Psoas major",
+     "side": "right"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "right"
+    },
+    {
+     "name": "Femoral nerve",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Tendon of psoas major",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Hip bone",
+     "side": "right",
+     "role": "bone"
+    },
+    {
+     "name": "Psoas major",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Fascia iliaca",
+     "side": "right",
+     "role": "fascia"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "right",
+     "role": "danger"
+    },
+    {
+     "name": "Femoral nerve",
+     "side": "right",
+     "role": "nerve"
+    }
+   ],
+   "card": {
+    "target": "Плоскость между сухожилием поясничной мышцы и подвздошно-лобковым возвышением (ПЛВ)",
+    "landmarks": [
+     "Подвздошно-лобковое возвышение и ПНПО (наклонная кортикальная линия)",
+     "Сухожилие поясничной мышцы над костью",
+     "Бедренная артерия медиально"
+    ],
+    "danger": [
+     "Бедренные артерия и вена",
+     "Бедренный нерв (латерально, поверхностнее)"
+    ],
+    "typicalDepth": "4–7 см (кость; при ИМТ ≥ 25 глубже)",
+    "depthSource": "КТ таза TotalSegmentator v2.0.1 (CC BY 4.0), мужчины 46–55 лет, лёжа на спине без давления датчиком: кожа → ПЛВ 49–83 мм (s0311 49–51, s0329 60–69, s0275 83; tools/anatcheck/ct_pelvis_peng.py, docs/anatcheck/pelvis_ct.txt); УЗИ-данных о глубине ПЛВ у взрослых не найдено (у подростков 33,5 ± 6,1 мм — Gurbuz H., Colak T. BMC Anesthesiol 2025;25:144)",
+    "depthCm": [
+     4,
+     7
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    -1
+   ],
+   "noLabel": [
+    "Iliopsoas fascia"
+   ],
+   "targetFrac": [
+    0.56,
+    0.64
+   ],
+   "modelDepthCm": 5.1,
+   "marks": [
+    {
+     "ru": "ПЛВ (подвздошно-лобковое возвышение)",
+     "kind": "point",
+     "pts": [
+      [
+       -0.0005,
+       0.1815,
+       -0.0733
+      ]
+     ]
+    }
+   ]
+  },
+  "PENGL": {
+   "ru": "PENG слева — вдоль паховой связки, над ПЛВ",
+   "group": "Тазобедренный сустав и пах",
+   "point": [
+    0.0009,
+    0.1846,
+    0.0762
+   ],
+   "dir": [
+    -0.1869,
+    0.9714,
+    0.1462
+   ],
+   "x": 0.0009,
+   "z": 0.0762,
+   "rotateDeg": 35,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 8,
+   "targetPoint": [
+    -0.0003,
+    0.1816,
+    0.0736
+   ],
+   "target": {
+    "name": "Tendon of psoas major",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Tendon of psoas major",
+     "side": "left"
+    },
+    {
+     "name": "Hip bone",
+     "side": "left"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "left"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "left"
+    },
+    {
+     "name": "Psoas major",
+     "side": "left"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "left"
+    },
+    {
+     "name": "Femoral nerve",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Tendon of psoas major",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Hip bone",
+     "side": "left",
+     "role": "bone"
+    },
+    {
+     "name": "Psoas major",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Iliacus muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Fascia iliaca",
+     "side": "left",
+     "role": "fascia"
+    },
+    {
+     "name": "Femoral artery",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Femoral vein",
+     "side": "left",
+     "role": "danger"
+    },
+    {
+     "name": "Femoral nerve",
+     "side": "left",
+     "role": "nerve"
+    }
+   ],
+   "card": {
+    "target": "Плоскость между сухожилием поясничной мышцы и подвздошно-лобковым возвышением (ПЛВ)",
+    "landmarks": [
+     "Подвздошно-лобковое возвышение и ПНПО (наклонная кортикальная линия)",
+     "Сухожилие поясничной мышцы над костью",
+     "Бедренная артерия медиально"
+    ],
+    "danger": [
+     "Бедренные артерия и вена",
+     "Бедренный нерв (латерально, поверхностнее)"
+    ],
+    "typicalDepth": "4–7 см (кость; при ИМТ ≥ 25 глубже)",
+    "depthSource": "КТ таза TotalSegmentator v2.0.1 (CC BY 4.0), мужчины 46–55 лет, лёжа на спине без давления датчиком: кожа → ПЛВ 49–83 мм (s0311 49–51, s0329 60–69, s0275 83; tools/anatcheck/ct_pelvis_peng.py, docs/anatcheck/pelvis_ct.txt); УЗИ-данных о глубине ПЛВ у взрослых не найдено (у подростков 33,5 ± 6,1 мм — Gurbuz H., Colak T. BMC Anesthesiol 2025;25:144)",
+    "depthCm": [
+     4,
+     7
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    0,
+    1
+   ],
+   "noLabel": [
+    "Iliopsoas fascia"
+   ],
+   "targetFrac": [
+    0.43,
+    0.64
+   ],
+   "modelDepthCm": 5.1,
+   "marks": [
+    {
+     "ru": "ПЛВ (подвздошно-лобковое возвышение)",
+     "kind": "point",
+     "pts": [
+      [
+       -0.0002,
+       0.1812,
+       0.0736
+      ]
+     ]
+    }
+   ]
+  },
+  "ESP_T5R": {
+   "ru": "ESP, T5 справа (продольно)",
+   "group": "Спина (вид снизу)",
+   "point": [
+    0.4574,
+    0.0651,
+    -0.0393
+   ],
+   "dir": [
+    -0.0833,
+    -0.9953,
+    -0.0485
+   ],
+   "x": 0.4574,
+   "z": -0.0393,
+   "rotateDeg": 90,
+   "tiltDeg": -30,
+   "rockDeg": 1.8,
+   "depthCm": 6.5,
+   "targetPoint": [
+    0.4494,
+    0.0654,
+    -0.0374
+   ],
+   "target": {
+    "name": "Vertebra T5"
+   },
+   "expect": [
+    {
+     "name": "Vertebra T5"
+    },
+    {
+     "name": "Rhomboid major muscle"
+    },
+    {
+     "name": "Ascending part of trapezius muscle"
+    },
+    {
+     "name": "Pleura"
+    },
+    {
+     "name": "Longissimus colli muscle",
+     "side": "right"
+    },
+    {
+     "name": "Longissimus thoracis muscle",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Trapezius muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Ascending part of trapezius muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Transverse part of trapezius muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Rhomboid major muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Longissimus colli muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Longissimus thoracis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Iliocostalis thoracis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Vertebra T5",
+     "role": "target"
+    },
+    {
+     "name": "Pleura",
+     "role": "danger"
+    }
+   ],
+   "card": {
+    "target": "Плоскость между мышцей, выпрямляющей позвоночник, и верхушкой поперечного отростка T5",
+    "landmarks": [
+     "Трапециевидная мышца",
+     "Большая ромбовидная мышца",
+     "Мышца, выпрямляющая позвоночник (длиннейшая)",
+     "Поперечный отросток T5 (плоская тень)"
+    ],
+    "danger": [
+     "Плевра (между отростками)"
+    ],
+    "typicalDepth": "1,5–3,5 см (отросток)",
+    "depthSource": "Satıcı M.H., Binici O. Harran Üniv Tıp Fak Derg 2024;21(2):260–5, doi:10.35440/hutfd.1489020 (T5–T6, 3 см от средней линии: 1,82 ± 0,46 см, 0,82–3,27; глубже с ИМТ)",
+    "depthCm": [
+     1.5,
+     3.5
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "labelAs": [
+    {
+     "name": "Longissimus colli muscle",
+     "side": "right",
+     "ru": "Мышца, выпрямляющая позвоночник (длиннейшая)"
+    }
+   ],
+   "noLabel": [
+    "Splenius colli muscle",
+    "Superficial investing cervical fascia",
+    "Investing abdominal fascia"
+   ],
+   "needleFrom": [
+    0.9946,
+    -0.026,
+    -0.1008
+   ],
+   "modelDepthCm": 3.4,
+   "targetFrac": [
+    0.44,
+    0.5
+   ]
+  },
+  "ESP_L4R": {
+   "ru": "ESP, L4 справа (продольно)",
+   "group": "Спина (вид снизу)",
+   "point": [
+    0.1439,
+    0.0841,
+    -0.031
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "x": 0.1439,
+   "z": -0.031,
+   "rotateDeg": 90,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 10.5,
+   "targetPoint": [
+    0.1475,
+    0.0855,
+    -0.0403
+   ],
+   "target": {
+    "name": "Vertebra L4"
+   },
+   "expect": [
+    {
+     "name": "Vertebra L4"
+    },
+    {
+     "name": "Longissimus thoracis muscle"
+    },
+    {
+     "name": "Psoas major"
+    },
+    {
+     "name": "Vertebra L3"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Iliocostalis lumborum muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Longissimus thoracis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Vertebra L4",
+     "role": "target"
+    },
+    {
+     "name": "Vertebra L3",
+     "role": "bone"
+    },
+    {
+     "name": "Vertebra L5",
+     "role": "bone"
+    },
+    {
+     "name": "Psoas major",
+     "side": "right",
+     "role": "muscle"
+    }
+   ],
+   "card": {
+    "target": "Плоскость под мышцей, выпрямляющей позвоночник, над поперечным отростком L4",
+    "landmarks": [
+     "Поперечные отростки L3 и L4 с тенями (в линейном кадре 4 см — два соседних; «трезубец» L3–L5 и L5 у крестца — конвексным датчиком)",
+     "Мышца, выпрямляющая позвоночник",
+     "Большая поясничная мышца глубже"
+    ],
+    "danger": [
+     "Почка (выше L3)",
+     "Поясничные сосуды"
+    ],
+    "typicalDepth": "4–6 см (поперечный отросток; при ИМТ ≥ 25 глубже)",
+    "depthSource": "Gharaei H. et al. Korean J Pain 2014;27(2):133–8, doi:10.3344/kjp.2014.27.2.133 (кожа → поперечный отросток L4 лёжа на животе 4,58–4,70 ± 0,6 см; ИМТ 25–29 глубже, чем < 25)",
+    "depthCm": [
+     4,
+     6
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    1,
+    0,
+    0
+   ],
+   "modelDepthCm": 5.5,
+   "targetFrac": [
+    0.55,
+    0.52
+   ]
+  },
+  "PSO_L34R": {
+   "ru": "Нейроаксиальный: парамедианный сагиттальный косой L3–L4",
+   "group": "Спина (вид снизу)",
+   "point": [
+    0.141,
+    0.0874,
+    -0.02
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "x": 0.141,
+   "z": -0.02,
+   "rotateDeg": 90,
+   "tiltDeg": -25,
+   "rockDeg": 0,
+   "depthCm": 10,
+   "targetPoint": [
+    0.1454,
+    0.081,
+    -0.007
+   ],
+   "target": {
+    "name": "Ligamenta flava"
+   },
+   "expect": [
+    {
+     "name": "Ligamenta flava"
+    },
+    {
+     "name": "Vertebra L3"
+    },
+    {
+     "name": "Vertebra L4"
+    },
+    {
+     "name": "Cauda equina"
+    },
+    {
+     "name": "Posterior longitudinal ligament"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Ligamenta flava",
+     "role": "target"
+    },
+    {
+     "name": "Vertebra L3",
+     "role": "bone"
+    },
+    {
+     "name": "Vertebra L4",
+     "role": "bone"
+    },
+    {
+     "name": "Posterior longitudinal ligament",
+     "role": "fascia"
+    },
+    {
+     "name": "Cauda equina",
+     "role": "nerve"
+    }
+   ],
+   "card": {
+    "target": "Междужковое окно: задний комплекс (жёлтая связка + твёрдая оболочка) между пластинками L3 и L4",
+    "landmarks": [
+     "«Пила» пластинок",
+     "Задний комплекс",
+     "Передний комплекс (задняя продольная связка, тело позвонка)"
+    ],
+    "danger": [
+     "Конский хвост",
+     "Эпидуральные вены"
+    ],
+    "typicalDepth": "2,5–8 см (задний комплекс; чаще 4–6 см, у худощавых мельче)",
+    "depthSource": "Ravi K.K. et al. J Anaesthesiol Clin Pharmacol 2011;27(1):39–42 (кожа → эпидуральное пространство, мм = 17,8 + 0,98 × ИМТ: 4,4 см при ИМТ 27); Alsaati I. et al. Tomography 2026;12(4):53 (МРТ, L3–L4 5,9 см)",
+    "depthCm": [
+     2.5,
+     8
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    -1,
+    0,
+    0
+   ],
+   "modelDepthCm": 4.9,
+   "targetFrac": [
+    0.5,
+    0.49
+   ]
+  },
+  "TLI_L34": {
+   "ru": "Нейроаксиальный: поперечный междужковый L3–L4",
+   "group": "Спина (вид снизу)",
+   "point": [
+    0.139,
+    0.0874,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "x": 0.139,
+   "z": 0,
+   "rotateDeg": 0,
+   "tiltDeg": -10,
+   "rockDeg": 20,
+   "depthCm": 8,
+   "targetPoint": [
+    0.1464,
+    0.0774,
+    -0.0002
+   ],
+   "target": {
+    "name": "Ligamenta flava"
+   },
+   "expect": [
+    {
+     "name": "Ligamenta flava"
+    },
+    {
+     "name": "Interspinous ligaments"
+    },
+    {
+     "name": "Cauda equina"
+    },
+    {
+     "name": "Posterior longitudinal ligament"
+    },
+    {
+     "name": "Vertebra L3"
+    },
+    {
+     "name": "Vertebra L4"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Ligamenta flava",
+     "role": "target"
+    },
+    {
+     "name": "Interspinous ligaments",
+     "role": "fascia"
+    },
+    {
+     "name": "Posterior longitudinal ligament",
+     "role": "fascia"
+    },
+    {
+     "name": "Vertebra L3",
+     "role": "bone"
+    },
+    {
+     "name": "Vertebra L4",
+     "role": "bone"
+    },
+    {
+     "name": "Cauda equina",
+     "role": "nerve"
+    }
+   ],
+   "card": {
+    "target": "Задний комплекс по средней линии в межостистом промежутке L3–L4",
+    "landmarks": [
+     "Межостистый промежуток (нет тени остистого отростка)",
+     "Суставные отростки («летучая мышь»)",
+     "Задний и передний комплексы"
+    ],
+    "danger": [
+     "Конский хвост"
+    ],
+    "typicalDepth": "2,5–8 см (задний комплекс; чаще 4–6 см, у худощавых мельче)",
+    "depthSource": "Ravi K.K. et al. J Anaesthesiol Clin Pharmacol 2011;27(1):39–42 (кожа → эпидуральное пространство, мм = 17,8 + 0,98 × ИМТ: 4,4 см при ИМТ 27); Alsaati I. et al. Tomography 2026;12(4):53 (МРТ, L3–L4 5,9 см)",
+    "depthCm": [
+     2.5,
+     8
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    -1,
+    0,
+    0
+   ],
+   "modelDepthCm": 3.9,
+   "targetFrac": [
+    0.5,
+    0.49
+   ]
+  },
+  "QL2_R": {
+   "ru": "Задний QL (QL2), справа, заднебоковой доступ",
+   "group": "Спина (вид снизу)",
+   "point": [
+    0.156,
+    0.072,
+    -0.055
+   ],
+   "dir": [
+    0,
+    -0.7071,
+    -0.7071
+   ],
+   "x": 0.156,
+   "z": -0.055,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 6.5,
+   "targetPoint": [
+    0.1561,
+    0.0776,
+    -0.0706
+   ],
+   "target": {
+    "name": "Quadratus lumborum muscle",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Quadratus lumborum muscle",
+     "side": "right"
+    },
+    {
+     "name": "Psoas major"
+    },
+    {
+     "name": "Latissimus dorsi muscle"
+    },
+    {
+     "name": "Posterior layer of thoracolumbar fascia",
+     "side": "right"
+    },
+    {
+     "name": "Middle layer of thoracolumbar fascia",
+     "side": "right"
+    },
+    {
+     "name": "Anterior layer of thoracolumbar fascia",
+     "side": "right"
+    },
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Quadratus lumborum muscle",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Posterior layer of thoracolumbar fascia",
+     "side": "right",
+     "role": "fascia"
+    },
+    {
+     "name": "Middle layer of thoracolumbar fascia",
+     "side": "right",
+     "role": "fascia"
+    },
+    {
+     "name": "Anterior layer of thoracolumbar fascia",
+     "side": "right",
+     "role": "fascia"
+    },
+    {
+     "name": "Psoas major",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Latissimus dorsi muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Transversus abdominis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Right kidney",
+     "role": "danger"
+    }
+   ],
+   "card": {
+    "target": "Задняя поверхность квадратной мышцы поясницы (грудопоясничная фасция, QL2)",
+    "landmarks": [
+     "Квадратная мышца поясницы",
+     "Грудопоясничная фасция",
+     "Поперечная мышца живота — латеральнее квадратной, медиальнее переходит в апоневроз",
+     "Большая поясничная мышца, поперечный отросток L4"
+    ],
+    "danger": [
+     "Почка",
+     "Брюшина"
+    ],
+    "typicalDepth": "1,5–4 см (у худощавых мельче; при ожирении — до 5 см и глубже)",
+    "depthCm": [
+     1.5,
+     4
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    0,
+    1,
+    0
+   ],
+   "modelDepthCm": 3.9,
+   "targetFrac": [
+    0.51,
+    0.6
+   ]
+  },
+  "AX_R": {
+   "ru": "Подмышечная справа",
+   "group": "Верхняя конечность и шея",
+   "point": [
+    0.4601,
+    0.1707,
+    -0.26
+   ],
+   "dir": [
+    -0.0629,
+    0.9922,
+    -0.1073
+   ],
+   "x": 0.4592,
+   "z": -0.2614,
+   "rotateDeg": 0,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 2,
+   "targetPoint": [
+    0.4618,
+    0.1719,
+    -0.2658
+   ],
+   "target": {
+    "name": "Median nerve",
+    "side": "right"
+   },
+   "expect": [
+    {
+     "name": "Median nerve",
+     "side": "right"
+    },
+    {
+     "name": "Brachial artery",
+     "side": "right"
+    },
+    {
+     "name": "Ulnar nerve",
+     "side": "right"
+    },
+    {
+     "name": "Radial nerve",
+     "side": "right"
+    },
+    {
+     "name": "Coracobrachialis muscle",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Median nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Ulnar nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Radial nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Musculocutaneous nerve",
+     "side": "right",
+     "role": "target"
+    },
+    {
+     "name": "Brachial artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Axillary artery",
+     "side": "right",
+     "role": "vessel"
+    },
+    {
+     "name": "Coracobrachialis muscle",
+     "side": "right",
+     "role": "muscle"
+    },
+    {
+     "name": "Humerus",
+     "side": "right",
+     "role": "bone"
+    }
+   ],
+   "card": {
+    "target": "Срединный, локтевой, лучевой нервы вокруг подмышечной/плечевой артерии; мышечно-кожный — в клювовидно-плечевой мышце",
+    "landmarks": [
+     "Подмышечная (плечевая) артерия",
+     "Клювовидно-плечевая и двуглавая мышцы",
+     "Плечевая кость"
+    ],
+    "danger": [
+     "Подмышечные вены (сжимаются датчиком)",
+     "Артерия — внутрисосудистое введение"
+    ],
+    "typicalDepth": "0,5–2 см",
+    "depthCm": [
+     0.5,
+     2
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    1,
+    0,
+    0
+   ],
+   "targetFrac": [
+    0.41,
+    0.61
+   ],
+   "modelDepthCm": 1.2
+  }
+ }
+}
