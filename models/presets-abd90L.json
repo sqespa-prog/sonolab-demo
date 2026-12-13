@@ -140,25 +140,25 @@
    "ru": "Надключичная справа",
    "group": "Верхняя конечность и шея",
    "point": [
-    0.5115,
-    0.1465,
-    -0.0819
+    0.51,
+    0.1475,
+    -0.0821
    ],
    "dir": [
     0.5452,
     0.7103,
     -0.4453
    ],
-   "x": 0.5115,
-   "z": -0.0819,
+   "x": 0.51,
+   "z": -0.0821,
    "rotateDeg": -80,
    "tiltDeg": -5,
    "rockDeg": 0,
    "depthCm": 5.5,
    "targetPoint": [
-    0.5136,
-    0.1419,
-    -0.0836
+    0.5133,
+    0.1439,
+    -0.0807
    ],
    "target": {
     "name": "Right subclavian artery"
@@ -241,11 +241,11 @@
     ],
     "typicalDepth": "1,5–3,5 см",
     "depthSource": "КТ TotalSegmentator v2.0.1 (CC BY 4.0), мужчины 44–46 лет: стенка подключичной артерии на I ребре 17–30 мм под кожей (s0263 25–26, s0021 17–30; docs/anatcheck/neck_ct.json, tools/anatcheck/ct_neck_measure.py); УЗИ-измерений глубины у взрослых не найдено",
+    "depthNote": "Стволы в модели на 1–2 см, как на УЗИ; «угловой карман» на I ребре — на 2,3–2,4 см. У худощавого пациента I ребро и карман бывают мельче (1,5–2 см): у модели нет поправки на телосложение",
     "depthCm": [
      1.5,
      3.5
-    ],
-    "depthNote": "У худощавого или среднего пациента на реальном УЗИ сплетение над I ребром обычно на 1,3–1,6 см — мельче, чем в модели (≈ 2,3–2,4 см): у модели нет поправки на телосложение"
+    ]
    },
    "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
    "needleFrom": [
@@ -255,7 +255,7 @@
    ],
    "targetFrac": [
     0.38,
-    0.44
+    0.45
    ],
    "modelDepthCm": 2.4
   },
@@ -3034,6 +3034,129 @@
     0.51,
     0.6
    ]
+  },
+  "ICB_L": {
+   "ru": "Подключичная (парасагиттально) слева",
+   "group": "Верхняя конечность и шея",
+   "point": [
+    0.4511,
+    0.1528,
+    0.145
+   ],
+   "dir": [
+    0.6133,
+    0.7898,
+    0.007
+   ],
+   "x": 0.4759,
+   "z": 0.1453,
+   "rotateDeg": -15,
+   "tiltDeg": 0,
+   "rockDeg": 0,
+   "depthCm": 7.5,
+   "targetPoint": [
+    0.4555,
+    0.1566,
+    0.1453
+   ],
+   "target": {
+    "name": "Axillary artery",
+    "side": "left"
+   },
+   "expect": [
+    {
+     "name": "Axillary artery",
+     "side": "left"
+    },
+    {
+     "name": "Pectoralis minor muscle",
+     "side": "left"
+    },
+    {
+     "name": "Lateral cord of brachial plexus",
+     "side": "left"
+    },
+    {
+     "name": "Posterior cord of brachial plexus",
+     "side": "left"
+    },
+    {
+     "name": "Medial cord of brachial plexus",
+     "side": "left"
+    },
+    {
+     "name": "Axillary vein",
+     "side": "left"
+    },
+    {
+     "name": "Pleura"
+    }
+   ],
+   "labels": [
+    {
+     "name": "Lateral cord of brachial plexus",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Posterior cord of brachial plexus",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Medial cord of brachial plexus",
+     "side": "left",
+     "role": "target"
+    },
+    {
+     "name": "Axillary artery",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Axillary vein",
+     "side": "left",
+     "role": "vessel"
+    },
+    {
+     "name": "Pectoralis minor muscle",
+     "side": "left",
+     "role": "muscle"
+    },
+    {
+     "name": "Pleura",
+     "role": "danger"
+    }
+   ],
+   "card": {
+    "target": "Пучки плечевого сплетения вокруг подмышечной артерии (цель — позади артерии, «6 часов»)",
+    "landmarks": [
+     "Большая и малая грудные мышцы",
+     "Подмышечная артерия и вена",
+     "Латеральный, задний, медиальный пучки"
+    ],
+    "danger": [
+     "Подмышечная вена",
+     "Плевра",
+     "Грудоакромиальная артерия"
+    ],
+    "typicalDepth": "3–5 см (артерия)",
+    "depthCm": [
+     3,
+     5
+    ]
+   },
+   "note": "Учебная модель по типичным значениям взрослого; положение, глубины и ориентиры — требует проверки специалистом.",
+   "needleFrom": [
+    1,
+    0,
+    0
+   ],
+   "targetFrac": [
+    0.53,
+    0.46
+   ],
+   "modelDepthCm": 3.5
   }
  }
 }
