@@ -2605,24 +2605,24 @@
    "ru": "ESP, T5 справа (продольно)",
    "group": "Спина (вид снизу)",
    "point": [
-    0.4568,
+    0.457,
     0.0661,
     -0.0338
    ],
    "dir": [
-    -0.0321,
+    -0.032,
     -0.9988,
-    -0.0373
+    -0.0372
    ],
-   "x": 0.4568,
+   "x": 0.457,
    "z": -0.0338,
    "rotateDeg": 90,
    "tiltDeg": -30,
    "rockDeg": 1.9,
    "depthCm": 6,
    "targetPoint": [
-    0.451,
-    0.0649,
+    0.4513,
+    0.0647,
     -0.0317
    ],
    "target": {
@@ -2727,9 +2727,9 @@
     "Investing abdominal fascia"
    ],
    "needleFrom": [
-    0.9955,
+    0.9956,
     0.0058,
-    -0.0941
+    -0.094
    ],
    "modelDepthCm": 3.1,
    "targetFrac": [
@@ -3319,7 +3319,7 @@
      "side": "right"
     },
     {
-     "name": "Brachial artery",
+     "name": "Axillary artery",
      "side": "right"
     },
     {
