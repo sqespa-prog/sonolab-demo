@@ -674,8 +674,8 @@
    "x": 0.1439,
    "z": -0.031,
    "rotateDeg": 90,
-   "tiltDeg": 0.0,
-   "rockDeg": 8.0,
+   "tiltDeg": -0.0,
+   "rockDeg": 8.1,
    "depthCm": 10.5,
    "targetPoint": [
     0.1475,

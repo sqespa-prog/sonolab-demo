@@ -156,7 +156,7 @@
     1,
     0
    ],
-   "level": 0.0055,
+   "level": 0.0033,
    "xRange": [
     -0.629,
     0.883
@@ -171,7 +171,7 @@
   "camera": {
    "target": [
     -0.04,
-    0.302,
+    0.301,
     0.008
    ],
    "dir": [
@@ -323,9 +323,9 @@
  "glbDelta": {
   "base": "human",
   "file": "human-flex.glbd",
-  "baseSha256": "a84825e7994bf2ca9fc02d755840c6d874c76b0313351a5101809c191f2c5da2",
+  "baseSha256": "bbca529a6a138e6f025a9166e46d678f373aab8a640e7cc7f86d016de7fc955b",
   "byteLength": 5110648,
-  "sha256": "c7757020d1ff994eca13fdba11e143a59f954f8d9be5b1c1103714cac8f67e12",
+  "sha256": "6742cbd8de81b7f5ead607e1915292449a26fb3fd0eb93d1e1bef211b1903dca",
   "note": "фигура позы конечностей — дельта к фигуре исходной позы: GLB = JSON дельты + BIN исходной + хвост (tools/fixes_limbs11.py)"
  }
 }

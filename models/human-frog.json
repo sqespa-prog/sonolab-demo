@@ -156,7 +156,7 @@
     1,
     0
    ],
-   "level": 0.0055,
+   "level": 0.0023,
    "xRange": [
     -0.832,
     0.883
@@ -171,7 +171,7 @@
   "camera": {
    "target": [
     -0.04,
-    0.203,
+    0.201,
     0.0
    ],
    "dir": [
@@ -323,9 +323,9 @@
  "glbDelta": {
   "base": "human",
   "file": "human-frog.glbd",
-  "baseSha256": "a84825e7994bf2ca9fc02d755840c6d874c76b0313351a5101809c191f2c5da2",
-  "byteLength": 5364028,
-  "sha256": "7a075ba4ac9f3b70bf9f604725378c9c8f83b788cc1284055b4184586efbf2be",
+  "baseSha256": "bbca529a6a138e6f025a9166e46d678f373aab8a640e7cc7f86d016de7fc955b",
+  "byteLength": 5364032,
+  "sha256": "c72fff8fbe962ad6b8d431c720574363665dd33943eea4c4f107dbcdbae3bd3d",
   "note": "фигура позы конечностей — дельта к фигуре исходной позы: GLB = JSON дельты + BIN исходной + хвост (tools/fixes_limbs11.py)"
  }
 }

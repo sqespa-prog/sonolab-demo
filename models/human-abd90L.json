@@ -324,9 +324,9 @@
  "glbDelta": {
   "base": "human",
   "file": "human-abd90L.glbd",
-  "baseSha256": "a84825e7994bf2ca9fc02d755840c6d874c76b0313351a5101809c191f2c5da2",
+  "baseSha256": "bbca529a6a138e6f025a9166e46d678f373aab8a640e7cc7f86d016de7fc955b",
   "byteLength": 5401816,
-  "sha256": "6582097c6ce1a630007a865390aee41f9e853b1bef01d1b149726a41f80d0e84",
+  "sha256": "e3c7b1c3c413c51f4e1c1e023fd3471d03397119e7655f5801829f07a758682d",
   "note": "фигура позы конечностей — дельта к фигуре исходной позы: GLB = JSON дельты + BIN исходной + хвост (tools/fixes_limbs11.py)"
  }
 }
